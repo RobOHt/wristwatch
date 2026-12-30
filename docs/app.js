@@ -15,7 +15,7 @@ const reveal = () => {
   $("#verdict").textContent = `${late ? `${late} by ${Math.abs(Math.round(o))} ms, ${frames} frames` : `These two agree to within a frame, at ${ms(o)}`} (90% interval ${ms(clip.low)} to ${ms(clip.high)}). The log explains ${pct(Math.max(0, clip.stored))} of the motion as published and ${pct(clip.explained)} at this offset.`;
 };
 const update = () => {
-  const s = +slider.value; $("#shift-text").textContent = s === 0 ? "0 ms" : `${Math.abs(s)} ms ${s > 0 ? "earlier" : "later"}`;
+  const s = +slider.value; $("#shift-text").textContent = s === 0 ? "0 ms" : `${Math.abs(s)} ms ${s > 0 ? "later" : "earlier"}`;
   if (clip) $("#explained").textContent = pct(Math.max(0, interp(clip.grid, clip.curve, s))); draw();
 };
 const draw = () => {
@@ -68,11 +68,11 @@ fetch("data.json").then((r) => r.json()).then((d) => {
   const labs = [...new Set(d.droid.readings.map((r) => r.lab))].sort();
   dots($("#droid"), labs.map((l) => ({ name: l, values: d.droid.readings.filter((r) => r.lab === l).map((r) => r.offset) })), -60, 60, 20, 110, () => css("--ink"), 26, 4.2, ["log early, ms", "log late, ms"]);
 
-  const M = $("#matter"), WAY = [["stored", "as published", "--soft"], ["one_shift", "one shift for all", "--video"], ["by_station", "a shift per station", "--log"]], head = el("div", undefined, "m-group m-head");
+  const M = $("#matter"), WAY = [["stored", "as published", "--soft"], ["by_station", "corrected", "--log"]], head = el("div", undefined, "m-group m-head");
   head.append(el("span", "The network sees"), el("span", `4:3 and 16:9 stations, ${d.matter["this row only | stored"].other.n} recordings`), el("span", `16:10 stations, ${d.matter["this row only | stored"]["16:10"].n} recordings`)); M.append(head);
   for (const [k, name] of [["this row only", "One row of the log"], ["this row and the 5 before", "Six rows, up to now"], ["5 rows either side", "Eleven rows, past and future"]]) {
     const g = el("div", undefined, "m-group"); g.append(el("h3", name));
-    for (const s of ["other", "16:10"]) { const b = el("div", undefined, "m-bars"); b.dataset.s = s === "other" ? "4:3 and 16:9 stations" : "16:10 stations"; for (const [w, label, c] of WAY) { const v = d.matter[`${k} | ${w}`][s].median, i = el("i", `${pct(v)} ${label}`); i.style.setProperty("--w", v / .5); i.style.setProperty("--c", `var(${c})`); b.append(i); } g.append(b); }
+    for (const s of ["other", "16:10"]) { const b = el("div", undefined, "m-bars"); b.dataset.s = s === "other" ? "4:3 and 16:9 stations" : "16:10 stations"; for (const [w, label, c] of WAY) { const v = d.matter[`${k} | ${w} | told`][s].median, i = el("i", `${pct(v)} ${label}`); i.style.setProperty("--w", v / .5); i.style.setProperty("--c", `var(${c})`); b.append(i); } g.append(b); }
     M.append(g);
   }
   $("#gaps").textContent = d.planted.gaps.map((g) => `${pct(g.found)} of the time for ${g.lost} frames`).join(", ").replace(/, ([^,]*)$/, " and $1");

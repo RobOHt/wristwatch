@@ -9,6 +9,7 @@ from concurrent.futures import ProcessPoolExecutor
 from dataclasses import asdict
 
 import numpy as np
+import requests
 
 from .clock import Report
 from .flow import video_flow
@@ -34,15 +35,18 @@ def groups(offsets: list[float], gap: float) -> list[list[float]]:
 
 def run(name: str, revision: str | None, episodes: int, seconds: float, only: list[str], jobs: int, seed: int) -> dict:
     data = Dataset.open(name, revision)
+    videos = [k for k, v in data.features.items() if v.get("dtype") == "video"]
+    if unknown := [c for c in only if c not in videos]:
+        raise ValueError(f"no video column named {', '.join(unknown)}. Available: {', '.join(videos)}")
     cams = only or cameras(data.features)
     if not cams:
         videos = [k for k, v in data.features.items() if v.get("dtype") == "video"]
-        raise SystemExit(
-            f"No camera looks like it rides on a moving part. Choose one with --camera. Available: {', '.join(videos)}"
+        raise ValueError(
+            f"no camera looks like it rides on a moving part. Choose one with --camera. Available: {', '.join(videos)}"
         )
     signals = candidates(data.features)
     if not signals:
-        raise SystemExit("No joint or pose columns found.")
+        raise ValueError("no joint or pose columns found.")
     rows = sample(data.rows(cams), episodes, seed)
     limit = int(seconds * data.fps)
     logs = [data.columns(r, limit) for r in rows]
@@ -70,6 +74,7 @@ def run(name: str, revision: str | None, episodes: int, seconds: float, only: li
             signal, report = pick(signals, recordings)
         except ValueError as problem:
             out["cameras"][cam] = dict(error=str(problem))
+            print(f"\n{cam}\n  can't tell: {problem}")
             continue
         out["cameras"][cam] = dict(signal=signal.name, **asdict(report))
         print(describe(cam, signal, report, data.fps))
@@ -113,20 +118,34 @@ def main(argv: list[str] | None = None) -> int:
     check.add_argument("--jobs", type=int, default=4)
     check.add_argument("--seed", type=int, default=0)
     check.add_argument("--json", metavar="FILE")
-    check.add_argument("--limit-ms", type=float, help="exit with 1 if any measured episode is further off than this")
+    check.add_argument(
+        "--limit-ms",
+        type=float,
+        help="exit with 1 if a measured episode is further off than this, with 2 if a camera could not be measured",
+    )
     a = top.parse_args(argv)
     if a.episodes < 3:
         top.error("--episodes must be at least 3, because each episode is measured with a model learned on the others")
-    out = run(a.dataset, a.revision, a.episodes, a.seconds, a.camera, a.jobs, a.seed)
+    try:
+        out = run(a.dataset, a.revision, a.episodes, a.seconds, a.camera, a.jobs, a.seed)
+    except (requests.HTTPError, requests.ConnectionError, FileNotFoundError, KeyError, ValueError) as problem:
+        code = getattr(getattr(problem, "response", None), "status_code", None)
+        if code in (401, 403, 404):
+            problem = (
+                f"{a.dataset} is not a public LeRobot dataset on the Hub, and there is no local folder of that name"
+            )
+        print(f"wristwatch: {problem}", file=sys.stderr)
+        return 2
     if a.json:
         with open(a.json, "w") as f:
             json.dump(out, f, indent=1)
     if a.limit_ms is not None:
+        blind = [c for c, v in out["cameras"].items() if not any(r["sure"] for r in v.get("readings", []))]
+        if blind:
+            print(f"\nnothing could be measured for {', '.join(blind)}, so the limit was not checked", file=sys.stderr)
+            return 2
         late = [
-            r
-            for c in out["cameras"].values()
-            for r in c.get("readings", [])
-            if r["sure"] and abs(r["offset_ms"]) > a.limit_ms
+            r for c in out["cameras"].values() for r in c["readings"] if r["sure"] and abs(r["offset_ms"]) > a.limit_ms
         ]
         if late:
             print(f"\n{len(late)} readings are more than {a.limit_ms:.0f} ms off")

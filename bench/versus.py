@@ -47,7 +47,7 @@ def ours(folder):
     if os.path.exists(folder + "-ww.json"): return json.load(open(folder + "-ww.json"))
     out = folder + "-ww.json"; subprocess.run([sys.executable, "-m", "wristwatch.cli", "check", folder, "--episodes", str(N), "--jobs", "2", "--seconds", "45", "--json", out], stdin=subprocess.DEVNULL, capture_output=True, text=True); return json.load(open(out))
 def found(folder):
-    """episodes each tool says are off against the rest, by its own published threshold"""
+    """episodes each tool says are off against the rest, physlint by its own rule, wristwatch by a limit of 1.5 frames set here"""
     out, err = physlint(folder); rep = json.loads(out)
     p = {int(re.search(r"(\d+)$", f["location"]["episode"]).group(1)): f["observed"].get("lag_frames") for r in rep["results"] if r["rule_id"] == "temporal.signal_alignment" for f in r["findings"] if "image" in (f["location"].get("stream") or "")}
     w = ours(folder); cam = next(iter(w["cameras"].values())); sure = [r for r in cam["readings"] if r["sure"]]; fps = w["fps"]

@@ -1,4 +1,4 @@
-"""Answer key: DROID raw, where every picture carries a stamp from the camera driver.
+"""Reference: DROID raw, where every picture carries the time stamp of the camera driver.
 
 Offset 0 here means "the picture shows the arm where the log puts it at the stamp in `frame_received`".
 DROID also stores `estimated_capture`, which is that stamp minus a constant 41 ms (droid/camera_utils/camera_readers/zed_camera.py).

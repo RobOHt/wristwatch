@@ -1,6 +1,6 @@
 """A second opinion on ABC-130k that shares nothing with the estimator but the files.
 
-No optical flow, no fitted model, no arm pose. While the arm rests, only the gripper moves, so the pixels that change belong to it.
+No optical flow and no fitted model. The arm's log is used only to find the moments when the arm rests. Then only the gripper moves, so the pixels that change belong to it.
 Their change is correlated with the change of the gripper's own log at each lag.
 """
 import json, os
