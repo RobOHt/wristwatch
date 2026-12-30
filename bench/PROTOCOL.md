@@ -2,7 +2,7 @@
 
 Written and committed before the held-out datasets were measured.
 
-**Development set.** The 34 datasets listed in `bench/dev.txt`. Every threshold in `src/wristwatch/clock.py` was chosen while looking at these.
+**Development set.** The datasets listed in `bench/dev.txt`. Every threshold in `src/wristwatch/clock.py` was chosen while looking at these.
 
 **Held-out set.** `bench/heldout.txt`, picked by rule and not by hand: all public, ungated LeRobot datasets among the 3,000 most downloaded on 2026-12-30 that have a wrist, hand or gripper camera and a joint or pose log, at least 10 episodes and at least 9 fps, minus simulated and generated ones, at most two per owner, minus everything in the development set. The first 60 by downloads.
 

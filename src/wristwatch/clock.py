@@ -39,6 +39,7 @@ class Episode:
         # The flow from a copy to the next picture equals the flow from the original, so copies can simply be dropped.
         # Left in, they lock the answer to zero whenever a converter repeated the row together with its picture.
         self.flow, self.frame_times = self.flow[~copy], self.frame_times[np.r_[True, ~copy]]
+        self.frame_index = np.flatnonzero(np.r_[True, ~copy])  # back to frame numbers in the file
 
 
 STILL = 0.05  # pixels at flow.WIDTH
@@ -131,22 +132,25 @@ def _solve(gram: np.ndarray, cross: np.ndarray, rows: int) -> np.ndarray:
     return np.linalg.solve(gram + RIDGE * rows * np.eye(len(gram)), cross)
 
 
-def _step(grid: np.ndarray, blocks: np.ndarray, noise: float) -> tuple[int | None, float]:
-    """Does one offset hold for the whole episode? Compare it with the best two-offset split of the same blocks."""
+def _step(grid: np.ndarray, blocks: np.ndarray, noise: float) -> tuple[int, float, float, float] | None:
+    """Does one offset hold for the whole episode? Compare it with the best two-offset split of the same blocks.
+
+    Returns the block where the second offset starts, both offsets, and the error left over with the two of them.
+    """
     n = len(blocks)
     if n < 8:
-        return None, 0.0
+        return None
     left = np.cumsum(blocks, 0)
     whole = left[-1]
     best = min(range(4, n - 3), key=lambda k: left[k - 1].min() + (whole - left[k - 1]).min())
     a, b = left[best - 1], whole - left[best - 1]
     gain = whole.min() - a.min() - b.min()
-    jump = peak(grid, -b) - peak(grid, -a)
+    first, second = peak(grid, -a), peak(grid, -b)
     frame = float(np.abs(grid[1] - grid[0]))
     inside = 0 < np.argmin(a) < len(grid) - 1 and 0 < np.argmin(b) < len(grid) - 1
-    if inside and gain > noise and abs(jump) > frame:
-        return best * BLOCK, jump
-    return None, 0.0
+    if inside and gain > noise and abs(second - first) > frame:
+        return best, first, second, float(a.min() + b.min())
+    return None
 
 
 def measure(
@@ -189,7 +193,9 @@ def measure(
         out = []
         for i in range(len(xs)):
             others = [j for j in np.flatnonzero(use) if j != i]
-            out.append(_solve(sum(grams[j] for j in others), sum(crosses[j] for j in others), sum(len(y[j]) for j in others)))
+            out.append(
+                _solve(sum(grams[j] for j in others), sum(crosses[j] for j in others), sum(len(y[j]) for j in others))
+            )
         return out
 
     # first pass: one offset for everybody
@@ -210,7 +216,7 @@ def measure(
     design = [[feats(i, o) for o in grid] for i in range(len(episodes))]
     done = 0
     curves: list[np.ndarray] = []
-    for done in range(1, rounds + 1):  # noqa: B007
+    for done in range(1, rounds + 1):
         curves = []
         fresh = offsets.copy()
         for i, model in enumerate(models(offsets, use)):
@@ -229,13 +235,25 @@ def measure(
     limit = max_width_ms or max(2 * period, 50.0)
     readings = []
     zero = int(np.argmin(np.abs(grid)))
-    for e, err, tot in zip(episodes, curves, total, strict=True):
-        blocks = np.stack([b.sum(0) for b in np.array_split(err, max(1, round(len(err) / BLOCK)))])
+    for e, err, tot, row in zip(episodes, curves, total, rows, strict=True):
+        parts = np.array_split(np.arange(len(err)), max(1, round(len(err) / BLOCK)))
+        starts, blocks = [p[0] for p in parts], np.stack([err[p].sum(0) for p in parts])
         share = 1 - err.sum(0) / tot
         picks = rng.integers(0, len(blocks), (200, len(blocks)))
         spread = np.array([peak(grid, -blocks[p].sum(0)) for p in picks])
         low, high = np.percentile(spread, [5, 95])
         offset, best = peak(grid, share), float(share.max())
+        step = _step(grid, blocks, 0.03 * tot)
+        if step is not None and 1 - step[3] / tot >= min_explained:
+            # two clocks: quote the one that holds for longer, with its own interval
+            cut, first, second, left = step
+            part = slice(0, cut) if cut >= len(blocks) - cut else slice(cut, None)
+            offset, best = (first if part.start == 0 else second), float(1 - left / tot)
+            size = len(blocks[part])
+            spread = np.array([peak(grid, -blocks[part][p].sum(0)) for p in rng.integers(0, size, (200, size))])
+            low, high = np.percentile(spread, [5, 95])
+        else:
+            step = None
         why = ""
         if best < min_explained:
             why = "the log does not explain this video"
@@ -243,7 +261,6 @@ def measure(
             why = "the best offset is at the edge of the search"
         elif high - low > limit:
             why = "too little motion to pin the offset down"
-        at, jump = _step(grid, blocks, 0.03 * tot)
         readings.append(
             Reading(
                 name=e.name,
@@ -256,8 +273,8 @@ def measure(
                 repeats=e.repeats,
                 sure=not why,
                 why_unsure=why,
-                step_at=at if not why else None,
-                step_ms=round(jump, 1) if not why else 0.0,
+                step_at=int(e.frame_index[np.flatnonzero(row)[starts[step[0]]]]) if step and not why else None,
+                step_ms=round(step[2] - step[1], 1) if step and not why else 0.0,
                 curve=[round(float(s), 4) for s in share],
                 meta=e.meta,
             )

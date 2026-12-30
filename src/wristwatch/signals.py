@@ -18,9 +18,13 @@ from .motion import JointLog, MotionLog, PoseLog
 
 Columns = dict[str, np.ndarray]
 
-CAMERA = re.compile(r"wrist|hand|gripper|arm|end_effector|umi\d|ego|head", re.I)
-NOT_A_CAMERA = re.compile(r"depth|seg_|tactile|_ir|fisheye|_rec$|third|overlay|track|scene|high|front|top|side", re.I)
-SKIP = re.compile(r"action|cmd|target|command|velocity|effort|torque|force|tactile|keypoint|valid|confidence|timestamp|width")
+CAMERA = re.compile(r"wrist|hand|gripper|arm|end_effector|umi\d|ego|head", re.IGNORECASE)
+NOT_A_CAMERA = re.compile(
+    r"depth|seg_|tactile|_ir|fisheye|_rec$|third|overlay|track|scene|high|front|top|side", re.IGNORECASE
+)
+SKIP = re.compile(
+    r"action|cmd|target|command|velocity|effort|torque|force|tactile|keypoint|valid|confidence|timestamp|width"
+)
 
 
 @dataclass(frozen=True)
@@ -78,7 +82,9 @@ def candidates(features: dict[str, dict]) -> list[Signal]:
         for i in quat:
             if i >= 3 and i + 3 < size:
                 tag = names[i].removesuffix("qx").strip("_.") or column
-                found.append(Signal(f"{column}[{tag}]", _pose(column, [i - 3, i - 2, i - 1], [i, i + 1, i + 2, i + 3], "quat")))
+                found.append(
+                    Signal(f"{column}[{tag}]", _pose(column, [i - 3, i - 2, i - 1], [i, i + 1, i + 2, i + 3], "quat"))
+                )
         turns = [i for i, n in enumerate(names) if re.search(r"(^|_|\.)(rx|roll)$", n)]
         for i in turns:
             if i >= 3 and i + 2 < size and re.search(r"(^|_|\.)z$", names[i - 1]):
@@ -91,12 +97,19 @@ def candidates(features: dict[str, dict]) -> list[Signal]:
         if size <= 9:
             found.append(Signal(column, _joints(column, list(range(min(size, 8))))))
         elif size in (12, 14, 16, 18, 26, 28):
-            starts = {0, size // 2, 7 if size == 28 else 0}  # 28: both arms first, then both hands, or arm and hand by side
+            starts = {
+                0,
+                size // 2,
+                7 if size == 28 else 0,
+            }  # 28: both arms first, then both hands, or arm and hand by side
             for first in sorted(starts):
                 last = min(first + min(size // 2, 7 if size == 28 else 8), size)
                 found.append(Signal(f"{column}[{first}:{last}]", _joints(column, list(range(first, last)))))
         else:
-            sides = {s: [i for i, n in enumerate(names) if s in n and "grip" not in n and "hand" not in n][:9] for s in ("left", "right")}
+            sides = {
+                s: [i for i, n in enumerate(names) if s in n and "grip" not in n and "hand" not in n][:9]
+                for s in ("left", "right")
+            }
             for side, at in sides.items():
                 if len(at) >= 5:
                     found.append(Signal(f"{column}[{side}]", _joints(column, at)))
@@ -118,7 +131,13 @@ def pick(signals: list[Signal], recordings: list[dict], **options) -> tuple[Sign
     for signal in signals:
         try:
             episodes = [
-                Episode(r["name"], r["flow"], r["frame_times"], signal.build(r["log_times"], r["columns"]), r.get("meta", {}))
+                Episode(
+                    r["name"],
+                    r["flow"],
+                    r["frame_times"],
+                    signal.build(r["log_times"], r["columns"]),
+                    r.get("meta", {}),
+                )
                 for r in recordings
             ]
             report = measure(episodes, **options)

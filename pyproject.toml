@@ -9,7 +9,7 @@ authors = [{ name = "Robin Zhong" }]
 dependencies = ["numpy>=2", "scipy>=1.14", "opencv-python-headless>=4.10", "av>=13", "pandas>=2.2", "pyarrow>=17", "requests>=2.32"]
 
 [project.optional-dependencies]
-ray = ["ray[data]>=2.40"]
+ray = ["ray[data]>=2.40", "typing-extensions>=4.12"]
 mcap = ["mcap>=1.2", "mcap-protobuf-support>=0.5"]
 raft = ["torch>=2.5", "torchvision>=0.20"]
 
@@ -17,7 +17,13 @@ raft = ["torch>=2.5", "torchvision>=0.20"]
 wristwatch = "wristwatch.cli:main"
 
 [dependency-groups]
-dev = ["pytest>=8", "ruff>=0.8"]
+dev = [
+    "h5py>=3.16.0",
+    "mcap>=1.7.0",
+    "mcap-protobuf-support>=0.6.0",
+    "pytest>=8",
+    "ruff>=0.8",
+]
 
 [build-system]
 requires = ["hatchling"]

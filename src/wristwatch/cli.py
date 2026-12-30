@@ -37,7 +37,9 @@ def run(name: str, revision: str | None, episodes: int, seconds: float, only: li
     cams = only or cameras(data.features)
     if not cams:
         videos = [k for k, v in data.features.items() if v.get("dtype") == "video"]
-        raise SystemExit(f"No camera looks like it rides on a moving part. Choose one with --camera. Available: {', '.join(videos)}")
+        raise SystemExit(
+            f"No camera looks like it rides on a moving part. Choose one with --camera. Available: {', '.join(videos)}"
+        )
     signals = candidates(data.features)
     if not signals:
         raise SystemExit("No joint or pose columns found.")
@@ -55,7 +57,14 @@ def run(name: str, revision: str | None, episodes: int, seconds: float, only: li
             times = np.arange(n) * 1000 / data.fps
             meta = dict(task=r.task)
             recordings.append(
-                dict(name=str(r.index), flow=flows[j * len(cams) + k], frame_times=times, log_times=times, columns=columns, meta=meta)
+                dict(
+                    name=str(r.index),
+                    flow=flows[j * len(cams) + k],
+                    frame_times=times,
+                    log_times=times,
+                    columns=columns,
+                    meta=meta,
+                )
             )
         try:
             signal, report = pick(signals, recordings)
@@ -75,7 +84,9 @@ def describe(cam: str, signal: Signal, report: Report, fps: float) -> str:
         return "\n".join([*lines, "  can't tell: the log does not explain this video well enough in any episode"])
     mid = float(np.median([r.offset_ms for r in sure]))
     side = "video lags behind the log" if mid < 0 else "log lags behind the video"
-    lines.append(f"  {side} by {abs(mid):.0f} ms ({abs(mid) / frame:.1f} frames), {len(sure)} of {len(report.readings)} episodes measured")
+    lines.append(
+        f"  {side} by {abs(mid):.0f} ms ({abs(mid) / frame:.1f} frames), {len(sure)} of {len(report.readings)} episodes measured"
+    )
     split = groups([r.offset_ms for r in sure], frame)
     if len(split) > 1:
         lines.append("  more than one clock: " + ", ".join(f"{np.median(g):+.0f} ms in {len(g)}" for g in split))
@@ -83,13 +94,17 @@ def describe(cam: str, signal: Signal, report: Report, fps: float) -> str:
         note = f"can't tell, {r.why_unsure}" if not r.sure else ""
         if r.step_at is not None:
             note = f"offset changes by {r.step_ms:+.0f} ms near frame {r.step_at}"
-        lines.append(f"    episode {r.name:>6}  {r.offset_ms:+7.1f} ms  [{r.low_ms:+.0f}, {r.high_ms:+.0f}]  explains {max(r.explained, 0):.0%}  {note}")
+        lines.append(
+            f"    episode {r.name:>6}  {r.offset_ms:+7.1f} ms  [{r.low_ms:+.0f}, {r.high_ms:+.0f}]  explains {max(r.explained, 0):.0%}  {note}"
+        )
     return "\n".join(lines)
 
 
 def main(argv: list[str] | None = None) -> int:
     top = argparse.ArgumentParser(prog="wristwatch", description=__doc__)
-    check = top.add_subparsers(dest="command", required=True).add_parser("check", help="measure a LeRobot dataset on the Hub or on disk")
+    check = top.add_subparsers(dest="command", required=True).add_parser(
+        "check", help="measure a LeRobot dataset on the Hub or on disk"
+    )
     check.add_argument("dataset")
     check.add_argument("--revision")
     check.add_argument("--episodes", type=int, default=10)
@@ -107,7 +122,12 @@ def main(argv: list[str] | None = None) -> int:
         with open(a.json, "w") as f:
             json.dump(out, f, indent=1)
     if a.limit_ms is not None:
-        late = [r for c in out["cameras"].values() for r in c.get("readings", []) if r["sure"] and abs(r["offset_ms"]) > a.limit_ms]
+        late = [
+            r
+            for c in out["cameras"].values()
+            for r in c.get("readings", [])
+            if r["sure"] and abs(r["offset_ms"]) > a.limit_ms
+        ]
         if late:
             print(f"\n{len(late)} readings are more than {a.limit_ms:.0f} ms off")
             return 1

@@ -79,7 +79,9 @@ class Dataset:
         return str(self.info.get("codebase_version", "")).startswith("v3")
 
     def _read(self, path: str) -> bytes:
-        return _get(f"{self.root}/{path}").content if self.root.startswith("http") else Path(self.root, path).read_bytes()
+        return (
+            _get(f"{self.root}/{path}").content if self.root.startswith("http") else Path(self.root, path).read_bytes()
+        )
 
     def _table(self, path: str, columns: list[str] | None = None) -> pd.DataFrame:
         return pd.read_parquet(io.BytesIO(self._read(path)), columns=columns)
@@ -107,7 +109,9 @@ class Dataset:
             for n in range(int(i["total_episodes"])):
                 at = dict(episode_chunk=n // size, episode_index=n)
                 video = {c: (i["video_path"].format(video_key=c, **at), 0.0) for c in cameras}
-                out.append(Row(n, tasks.get(n, (0, ""))[0], i["data_path"].format(**at), video, tasks.get(n, (0, ""))[1]))
+                out.append(
+                    Row(n, tasks.get(n, (0, ""))[0], i["data_path"].format(**at), video, tasks.get(n, (0, ""))[1])
+                )
             return out
         return [r for part in self._episode_tables() for r in self._v3_rows(part, cameras)]
 
@@ -127,7 +131,9 @@ class Dataset:
             for c in cameras:
                 at = dict(chunk_index=int(m[f"videos/{c}/chunk_index"]), file_index=int(m[f"videos/{c}/file_index"]))
                 videos[c] = (self.info["video_path"].format(video_key=c, **at), float(m[f"videos/{c}/from_timestamp"]))
-            data = self.info["data_path"].format(chunk_index=int(m["data/chunk_index"]), file_index=int(m["data/file_index"]))
+            data = self.info["data_path"].format(
+                chunk_index=int(m["data/chunk_index"]), file_index=int(m["data/file_index"])
+            )
             tasks = m.get("tasks")
             task = str(tasks[0]) if tasks is not None and len(tasks) else ""
             out.append(Row(int(m["episode_index"]), int(m["length"]), data, videos, task))

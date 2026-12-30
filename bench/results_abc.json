@@ -1,0 +1,4904 @@
+{
+ "raw_left": [
+  {
+   "name": "fold_a_paper_plane_with_a_square_sheet_of_paper_pick_it_up_from_the_middle",
+   "offset": 87.6,
+   "low": 78.4,
+   "high": 93.5,
+   "sure": true,
+   "explained": 0.304,
+   "stored": 0.22
+  },
+  {
+   "name": "fold_and_stack_the_skirts",
+   "offset": 72.6,
+   "low": 64.5,
+   "high": 81.6,
+   "sure": true,
+   "explained": 0.279,
+   "stored": 0.16
+  },
+  {
+   "name": "insert_the_plug",
+   "offset": 72.3,
+   "low": 70.4,
+   "high": 74.7,
+   "sure": true,
+   "explained": 0.635,
+   "stored": 0.478
+  },
+  {
+   "name": "organize_the_hangers",
+   "offset": 78.4,
+   "low": 73.7,
+   "high": 83.4,
+   "sure": true,
+   "explained": 0.607,
+   "stored": 0.514
+  },
+  {
+   "name": "place_and_organize_the_chips_bags_onto_the_shelf",
+   "offset": 72.2,
+   "low": 61.2,
+   "high": 81.7,
+   "sure": true,
+   "explained": 0.22,
+   "stored": 0.128
+  },
+  {
+   "name": "place_and_organize_the_fake_fruits_in_the_fruit_bowl",
+   "offset": 53.2,
+   "low": 42.2,
+   "high": 64.9,
+   "sure": true,
+   "explained": 0.733,
+   "stored": 0.677
+  },
+  {
+   "name": "place_and_organize_the_pasta_boxes_and_bags_onto_the_shelf",
+   "offset": 72.3,
+   "low": 66.1,
+   "high": 77.2,
+   "sure": true,
+   "explained": 0.475,
+   "stored": 0.398
+  },
+  {
+   "name": "place_and_organize_the_stuffed_toys_onto_the_shelf",
+   "offset": 72.5,
+   "low": 65.7,
+   "high": 78.5,
+   "sure": true,
+   "explained": 0.375,
+   "stored": 0.289
+  },
+  {
+   "name": "place_the_coffee_filter_in_the_dripper",
+   "offset": 73.9,
+   "low": 62.0,
+   "high": 82.1,
+   "sure": true,
+   "explained": 0.698,
+   "stored": 0.601
+  },
+  {
+   "name": "place_the_food_in_the_zip_top_bag_and_seal_the_zipper",
+   "offset": 75.7,
+   "low": 69.0,
+   "high": 81.5,
+   "sure": true,
+   "explained": 0.544,
+   "stored": 0.444
+  },
+  {
+   "name": "place_the_plates_into_the_plastic_bin_on_the_countertop",
+   "offset": 75.7,
+   "low": 69.3,
+   "high": 86.4,
+   "sure": true,
+   "explained": 0.468,
+   "stored": 0.362
+  },
+  {
+   "name": "place_the_t_shirt_on_the_hanger",
+   "offset": 67.9,
+   "low": 60.8,
+   "high": 73.3,
+   "sure": true,
+   "explained": 0.393,
+   "stored": 0.297
+  },
+  {
+   "name": "put_the_screwdriver_in_the_bin",
+   "offset": 360.2,
+   "low": -400.1,
+   "high": 358.9,
+   "sure": false,
+   "explained": -0.008,
+   "stored": -0.014
+  },
+  {
+   "name": "remove_the_phone_from_the_phone_stand",
+   "offset": 74.8,
+   "low": 66.6,
+   "high": 85.8,
+   "sure": true,
+   "explained": 0.336,
+   "stored": 0.233
+  },
+  {
+   "name": "remove_the_socks_clipped_to_the_hanger",
+   "offset": 80.6,
+   "low": 74.9,
+   "high": 88.4,
+   "sure": true,
+   "explained": 0.538,
+   "stored": 0.426
+  },
+  {
+   "name": "set_the_dinner_table_for_one_person",
+   "offset": 80.3,
+   "low": 66.7,
+   "high": 104.4,
+   "sure": true,
+   "explained": 0.566,
+   "stored": 0.464
+  },
+  {
+   "name": "sort_the_tools_into_containers",
+   "offset": 71.4,
+   "low": 67.6,
+   "high": 74.7,
+   "sure": true,
+   "explained": 0.558,
+   "stored": 0.464
+  },
+  {
+   "name": "take_the_beverage_out_of_the_canvas_bag",
+   "offset": 73.4,
+   "low": 68.3,
+   "high": 77.4,
+   "sure": true,
+   "explained": 0.632,
+   "stored": 0.533
+  },
+  {
+   "name": "unload_the_plates_from_the_dish_rack",
+   "offset": 71.5,
+   "low": 64.5,
+   "high": 77.8,
+   "sure": true,
+   "explained": 0.46,
+   "stored": 0.35
+  },
+  {
+   "name": "wrap_the_cables",
+   "offset": 77.0,
+   "low": 73.8,
+   "high": 81.8,
+   "sure": true,
+   "explained": 0.682,
+   "stored": 0.572
+  }
+ ],
+ "raw_right": [
+  {
+   "name": "fold_a_paper_plane_with_a_square_sheet_of_paper_pick_it_up_from_the_middle",
+   "offset": 84.2,
+   "low": 69.3,
+   "high": 100.7,
+   "sure": true,
+   "explained": 0.158,
+   "stored": 0.106
+  },
+  {
+   "name": "fold_and_stack_the_skirts",
+   "offset": 82.7,
+   "low": 76.4,
+   "high": 91.5,
+   "sure": true,
+   "explained": 0.316,
+   "stored": 0.139
+  },
+  {
+   "name": "insert_the_plug",
+   "offset": 77.7,
+   "low": 74.6,
+   "high": 81.8,
+   "sure": true,
+   "explained": 0.493,
+   "stored": 0.394
+  },
+  {
+   "name": "organize_the_hangers",
+   "offset": 81.7,
+   "low": 66.0,
+   "high": 92.0,
+   "sure": true,
+   "explained": 0.352,
+   "stored": 0.274
+  },
+  {
+   "name": "place_and_organize_the_chips_bags_onto_the_shelf",
+   "offset": 76.1,
+   "low": 71.2,
+   "high": 83.0,
+   "sure": true,
+   "explained": 0.409,
+   "stored": 0.268
+  },
+  {
+   "name": "place_and_organize_the_fake_fruits_in_the_fruit_bowl",
+   "offset": 74.4,
+   "low": 62.7,
+   "high": 80.9,
+   "sure": true,
+   "explained": 0.621,
+   "stored": 0.488
+  },
+  {
+   "name": "place_and_organize_the_pasta_boxes_and_bags_onto_the_shelf",
+   "offset": 82.5,
+   "low": 72.1,
+   "high": 93.6,
+   "sure": true,
+   "explained": 0.412,
+   "stored": 0.287
+  },
+  {
+   "name": "place_and_organize_the_stuffed_toys_onto_the_shelf",
+   "offset": 77.1,
+   "low": 69.8,
+   "high": 84.6,
+   "sure": true,
+   "explained": 0.455,
+   "stored": 0.373
+  },
+  {
+   "name": "place_the_coffee_filter_in_the_dripper",
+   "offset": 78.5,
+   "low": 71.7,
+   "high": 85.8,
+   "sure": true,
+   "explained": 0.691,
+   "stored": 0.594
+  },
+  {
+   "name": "place_the_food_in_the_zip_top_bag_and_seal_the_zipper",
+   "offset": 74.8,
+   "low": 69.0,
+   "high": 81.8,
+   "sure": true,
+   "explained": 0.361,
+   "stored": 0.236
+  },
+  {
+   "name": "place_the_plates_into_the_plastic_bin_on_the_countertop",
+   "offset": 71.7,
+   "low": 66.2,
+   "high": 75.7,
+   "sure": true,
+   "explained": 0.542,
+   "stored": 0.437
+  },
+  {
+   "name": "place_the_t_shirt_on_the_hanger",
+   "offset": 71.1,
+   "low": 66.5,
+   "high": 76.5,
+   "sure": true,
+   "explained": 0.542,
+   "stored": 0.412
+  },
+  {
+   "name": "put_the_screwdriver_in_the_bin",
+   "offset": 80.0,
+   "low": 57.5,
+   "high": 98.8,
+   "sure": true,
+   "explained": 0.616,
+   "stored": 0.482
+  },
+  {
+   "name": "remove_the_phone_from_the_phone_stand",
+   "offset": 77.5,
+   "low": 74.4,
+   "high": 79.9,
+   "sure": true,
+   "explained": 0.571,
+   "stored": 0.415
+  },
+  {
+   "name": "remove_the_socks_clipped_to_the_hanger",
+   "offset": 79.7,
+   "low": 74.4,
+   "high": 84.9,
+   "sure": true,
+   "explained": 0.495,
+   "stored": 0.387
+  },
+  {
+   "name": "set_the_dinner_table_for_one_person",
+   "offset": 68.5,
+   "low": 55.7,
+   "high": 78.6,
+   "sure": true,
+   "explained": 0.459,
+   "stored": 0.398
+  },
+  {
+   "name": "sort_the_tools_into_containers",
+   "offset": 72.7,
+   "low": 69.2,
+   "high": 78.1,
+   "sure": true,
+   "explained": 0.303,
+   "stored": 0.245
+  },
+  {
+   "name": "take_the_beverage_out_of_the_canvas_bag",
+   "offset": 52.2,
+   "low": 16.1,
+   "high": 73.8,
+   "sure": true,
+   "explained": 0.588,
+   "stored": 0.556
+  },
+  {
+   "name": "unload_the_plates_from_the_dish_rack",
+   "offset": 74.7,
+   "low": 69.7,
+   "high": 81.0,
+   "sure": true,
+   "explained": 0.523,
+   "stored": 0.411
+  },
+  {
+   "name": "wrap_the_cables",
+   "offset": 75.6,
+   "low": 67.3,
+   "high": 82.4,
+   "sure": true,
+   "explained": 0.606,
+   "stored": 0.504
+  }
+ ],
+ "copy": {
+  "96": {
+   "task": "sort the legos into containers by color",
+   "left": {
+    "offset": 68.3,
+    "low": 59.1,
+    "high": 76.4,
+    "sure": true,
+    "explained": 0.412,
+    "stored": 0.359,
+    "why": ""
+   },
+   "right": {
+    "offset": 60.5,
+    "low": 51.8,
+    "high": 68.3,
+    "sure": true,
+    "explained": 0.474,
+    "stored": 0.425,
+    "why": ""
+   }
+  },
+  "50": {
+   "task": "place and organize the fake fruits in the fruit bowl",
+   "left": {
+    "offset": -15.2,
+    "low": -23.1,
+    "high": -5.8,
+    "sure": true,
+    "explained": 0.445,
+    "stored": 0.445,
+    "why": ""
+   },
+   "right": {
+    "offset": -23.1,
+    "low": -28.4,
+    "high": -16.7,
+    "sure": true,
+    "explained": 0.338,
+    "stored": 0.333,
+    "why": ""
+   }
+  },
+  "37": {
+   "task": "organize the chemistry lab equipment",
+   "left": {
+    "offset": 72.7,
+    "low": 66.6,
+    "high": 79.2,
+    "sure": true,
+    "explained": 0.613,
+    "stored": 0.523,
+    "why": ""
+   },
+   "right": {
+    "offset": 69.7,
+    "low": 61.3,
+    "high": 79.8,
+    "sure": true,
+    "explained": 0.558,
+    "stored": 0.462,
+    "why": ""
+   }
+  },
+  "124": {
+   "task": "write a sentence on the whiteboard",
+   "left": {
+    "offset": 76.4,
+    "low": 47.8,
+    "high": 94.1,
+    "sure": true,
+    "explained": 0.399,
+    "stored": 0.328,
+    "why": ""
+   },
+   "right": {
+    "offset": 73.9,
+    "low": 63.1,
+    "high": 87.8,
+    "sure": true,
+    "explained": 0.465,
+    "stored": 0.378,
+    "why": ""
+   }
+  },
+  "1617": {
+   "task": "set up the instrument practice props",
+   "left": {
+    "offset": 92.8,
+    "low": 78.1,
+    "high": 103.7,
+    "sure": true,
+    "explained": 0.192,
+    "stored": 0.101,
+    "why": ""
+   },
+   "right": {
+    "offset": 90.1,
+    "low": 80.2,
+    "high": 99.4,
+    "sure": true,
+    "explained": 0.274,
+    "stored": 0.183,
+    "why": ""
+   }
+  },
+  "1563": {
+   "task": "organize the desk",
+   "left": {
+    "offset": 90.0,
+    "low": 84.3,
+    "high": 96.4,
+    "sure": true,
+    "explained": 0.327,
+    "stored": 0.234,
+    "why": ""
+   },
+   "right": {
+    "offset": 80.8,
+    "low": 68.7,
+    "high": 89.5,
+    "sure": true,
+    "explained": 0.378,
+    "stored": 0.298,
+    "why": ""
+   }
+  },
+  "1560": {
+   "task": "open the pen caps",
+   "left": {
+    "offset": 87.8,
+    "low": 82.6,
+    "high": 93.3,
+    "sure": true,
+    "explained": 0.387,
+    "stored": 0.241,
+    "why": ""
+   },
+   "right": {
+    "offset": 67.4,
+    "low": 62.8,
+    "high": 72.5,
+    "sure": true,
+    "explained": 0.418,
+    "stored": 0.27,
+    "why": ""
+   }
+  },
+  "1636": {
+   "task": "unload the batteries from the remote control",
+   "left": {
+    "offset": 79.5,
+    "low": 68.1,
+    "high": 99.9,
+    "sure": true,
+    "explained": 0.694,
+    "stored": 0.593,
+    "why": ""
+   },
+   "right": {
+    "offset": 80.4,
+    "low": 76.3,
+    "high": 85.8,
+    "sure": true,
+    "explained": 0.587,
+    "stored": 0.462,
+    "why": ""
+   }
+  },
+  "3245": {
+   "task": "put the keys on the keyring",
+   "left": {
+    "offset": 58.0,
+    "low": 46.4,
+    "high": 68.1,
+    "sure": true,
+    "explained": 0.476,
+    "stored": 0.442,
+    "why": ""
+   },
+   "right": {
+    "offset": 68.0,
+    "low": 62.6,
+    "high": 72.6,
+    "sure": true,
+    "explained": 0.481,
+    "stored": 0.439,
+    "why": ""
+   }
+  },
+  "3207": {
+   "task": "load the mixed dishes into the dish rack",
+   "left": {
+    "offset": 76.5,
+    "low": 69.7,
+    "high": 81.7,
+    "sure": true,
+    "explained": 0.638,
+    "stored": 0.525,
+    "why": ""
+   },
+   "right": {
+    "offset": 67.9,
+    "low": 55.3,
+    "high": 81.8,
+    "sure": true,
+    "explained": 0.375,
+    "stored": 0.258,
+    "why": ""
+   }
+  },
+  "3185": {
+   "task": "fold and stack the t-shirts",
+   "left": {
+    "offset": 77.0,
+    "low": 72.9,
+    "high": 82.6,
+    "sure": true,
+    "explained": 0.265,
+    "stored": 0.178,
+    "why": ""
+   },
+   "right": {
+    "offset": 61.7,
+    "low": 56.8,
+    "high": 66.3,
+    "sure": true,
+    "explained": 0.439,
+    "stored": 0.324,
+    "why": ""
+   }
+  },
+  "3237": {
+   "task": "place the skirt on the hanger",
+   "left": {
+    "offset": 67.0,
+    "low": 59.9,
+    "high": 74.3,
+    "sure": true,
+    "explained": 0.401,
+    "stored": 0.308,
+    "why": ""
+   },
+   "right": {
+    "offset": 64.2,
+    "low": 55.5,
+    "high": 72.6,
+    "sure": true,
+    "explained": 0.4,
+    "stored": 0.327,
+    "why": ""
+   }
+  },
+  "4758": {
+   "task": "place the letter into the envelope and seal it",
+   "left": {
+    "offset": 83.2,
+    "low": 73.5,
+    "high": 92.1,
+    "sure": true,
+    "explained": 0.35,
+    "stored": 0.272,
+    "why": ""
+   },
+   "right": {
+    "offset": 72.8,
+    "low": 62.5,
+    "high": 81.5,
+    "sure": true,
+    "explained": 0.402,
+    "stored": 0.325,
+    "why": ""
+   }
+  },
+  "4733": {
+   "task": "load the staples into the stapler",
+   "left": {
+    "offset": 54.0,
+    "low": 35.8,
+    "high": 64.4,
+    "sure": true,
+    "explained": 0.291,
+    "stored": 0.272,
+    "why": ""
+   },
+   "right": {
+    "offset": 65.0,
+    "low": 55.6,
+    "high": 74.7,
+    "sure": true,
+    "explained": 0.376,
+    "stored": 0.33,
+    "why": ""
+   }
+  },
+  "4719": {
+   "task": "fold and stack the tank tops",
+   "left": {
+    "offset": 69.4,
+    "low": 57.1,
+    "high": 84.4,
+    "sure": true,
+    "explained": 0.313,
+    "stored": 0.23,
+    "why": ""
+   },
+   "right": {
+    "offset": 77.3,
+    "low": 68.1,
+    "high": 86.4,
+    "sure": true,
+    "explained": 0.298,
+    "stored": 0.171,
+    "why": ""
+   }
+  },
+  "4815": {
+   "task": "unlock the padlock with the key",
+   "left": {
+    "offset": 63.7,
+    "low": 53.9,
+    "high": 72.8,
+    "sure": true,
+    "explained": 0.404,
+    "stored": 0.379,
+    "why": ""
+   },
+   "right": {
+    "offset": 65.7,
+    "low": 56.9,
+    "high": 74.3,
+    "sure": true,
+    "explained": 0.479,
+    "stored": 0.454,
+    "why": ""
+   }
+  },
+  "6364": {
+   "task": "fold and stack the t-shirts",
+   "left": {
+    "offset": 70.8,
+    "low": 57.8,
+    "high": 84.6,
+    "sure": true,
+    "explained": 0.112,
+    "stored": 0.046,
+    "why": ""
+   },
+   "right": {
+    "offset": 58.9,
+    "low": 52.6,
+    "high": 64.2,
+    "sure": true,
+    "explained": 0.39,
+    "stored": 0.327,
+    "why": ""
+   }
+  },
+  "6425": {
+   "task": "put the plastic bottles in the bin",
+   "left": {
+    "offset": 72.6,
+    "low": 62.3,
+    "high": 82.0,
+    "sure": true,
+    "explained": 0.645,
+    "stored": 0.62,
+    "why": ""
+   },
+   "right": {
+    "offset": 71.8,
+    "low": 59.8,
+    "high": 82.1,
+    "sure": true,
+    "explained": 0.426,
+    "stored": 0.401,
+    "why": ""
+   }
+  },
+  "6370": {
+   "task": "fold and stack the tank tops",
+   "left": {
+    "offset": -28.2,
+    "low": -33.3,
+    "high": -22.7,
+    "sure": true,
+    "explained": 0.467,
+    "stored": 0.453,
+    "why": ""
+   },
+   "right": {
+    "offset": -35.0,
+    "low": -48.7,
+    "high": -24.6,
+    "sure": true,
+    "explained": 0.395,
+    "stored": 0.375,
+    "why": ""
+   }
+  },
+  "6360": {
+   "task": "fold and stack the t-shirts",
+   "left": {
+    "offset": 60.9,
+    "low": 50.6,
+    "high": 69.7,
+    "sure": true,
+    "explained": 0.217,
+    "stored": 0.123,
+    "why": ""
+   },
+   "right": {
+    "offset": 84.7,
+    "low": 76.6,
+    "high": 92.4,
+    "sure": true,
+    "explained": 0.365,
+    "stored": 0.188,
+    "why": ""
+   }
+  },
+  "7926": {
+   "task": "place the bread",
+   "left": {
+    "offset": 76.8,
+    "low": 64.7,
+    "high": 89.1,
+    "sure": true,
+    "explained": 0.525,
+    "stored": 0.4,
+    "why": ""
+   },
+   "right": {
+    "offset": 66.5,
+    "low": 43.6,
+    "high": 90.5,
+    "sure": false,
+    "explained": 0.094,
+    "stored": 0.05,
+    "why": "the log does not explain this video"
+   }
+  },
+  "7979": {
+   "task": "take the credit cards out of the card holder",
+   "left": {
+    "offset": 64.2,
+    "low": 59.6,
+    "high": 68.3,
+    "sure": true,
+    "explained": 0.429,
+    "stored": 0.364,
+    "why": ""
+   },
+   "right": {
+    "offset": 66.5,
+    "low": 61.6,
+    "high": 72.6,
+    "sure": true,
+    "explained": 0.39,
+    "stored": 0.324,
+    "why": ""
+   }
+  },
+  "7988": {
+   "task": "unload the plates from the dish rack",
+   "left": {
+    "offset": 71.1,
+    "low": 67.9,
+    "high": 74.1,
+    "sure": true,
+    "explained": 0.141,
+    "stored": 0.05,
+    "why": ""
+   },
+   "right": {
+    "offset": 44.5,
+    "low": 39.5,
+    "high": 51.1,
+    "sure": true,
+    "explained": 0.451,
+    "stored": 0.396,
+    "why": ""
+   }
+  },
+  "7942": {
+   "task": "put the credit cards into the card holder",
+   "left": {
+    "offset": 69.9,
+    "low": 65.6,
+    "high": 73.6,
+    "sure": true,
+    "explained": 0.474,
+    "stored": 0.396,
+    "why": ""
+   },
+   "right": {
+    "offset": 65.6,
+    "low": 60.6,
+    "high": 72.3,
+    "sure": true,
+    "explained": 0.463,
+    "stored": 0.406,
+    "why": ""
+   }
+  },
+  "9582": {
+   "task": "place the food in the zip-top bag and seal the zipper",
+   "left": {
+    "offset": 83.1,
+    "low": 75.5,
+    "high": 89.1,
+    "sure": true,
+    "explained": 0.472,
+    "stored": 0.286,
+    "why": ""
+   },
+   "right": {
+    "offset": 67.1,
+    "low": 63.2,
+    "high": 71.5,
+    "sure": true,
+    "explained": 0.68,
+    "stored": 0.595,
+    "why": ""
+   }
+  },
+  "9648": {
+   "task": "wrap the headphones",
+   "left": {
+    "offset": 63.0,
+    "low": 47.2,
+    "high": 81.0,
+    "sure": true,
+    "explained": 0.124,
+    "stored": 0.068,
+    "why": ""
+   },
+   "right": {
+    "offset": 87.3,
+    "low": 78.8,
+    "high": 91.7,
+    "sure": true,
+    "explained": 0.296,
+    "stored": 0.212,
+    "why": ""
+   }
+  },
+  "9593": {
+   "task": "put the credit cards into the card holder",
+   "left": {
+    "offset": 71.8,
+    "low": 63.7,
+    "high": 79.5,
+    "sure": true,
+    "explained": 0.471,
+    "stored": 0.365,
+    "why": ""
+   },
+   "right": {
+    "offset": 63.2,
+    "low": 51.0,
+    "high": 74.0,
+    "sure": true,
+    "explained": 0.475,
+    "stored": 0.374,
+    "why": ""
+   }
+  },
+  "9602": {
+   "task": "put the plastic bottles in the bin",
+   "left": {
+    "offset": 84.4,
+    "low": 73.4,
+    "high": 94.7,
+    "sure": true,
+    "explained": 0.337,
+    "stored": 0.233,
+    "why": ""
+   },
+   "right": {
+    "offset": 75.0,
+    "low": 63.8,
+    "high": 93.9,
+    "sure": true,
+    "explained": 0.383,
+    "stored": 0.286,
+    "why": ""
+   }
+  },
+  "11066": {
+   "task": "fold and stack the t-shirts",
+   "left": {
+    "offset": 73.2,
+    "low": 66.9,
+    "high": 80.7,
+    "sure": true,
+    "explained": 0.418,
+    "stored": 0.329,
+    "why": ""
+   },
+   "right": {
+    "offset": 74.2,
+    "low": 68.3,
+    "high": 80.0,
+    "sure": true,
+    "explained": 0.497,
+    "stored": 0.397,
+    "why": ""
+   }
+  },
+  "11049": {
+   "task": "arrange the flowers into the vase",
+   "left": {
+    "offset": -13.7,
+    "low": -19.8,
+    "high": -9.0,
+    "sure": true,
+    "explained": 0.436,
+    "stored": 0.436,
+    "why": ""
+   },
+   "right": {
+    "offset": -13.0,
+    "low": -19.2,
+    "high": -6.8,
+    "sure": true,
+    "explained": 0.48,
+    "stored": 0.48,
+    "why": ""
+   }
+  },
+  "11068": {
+   "task": "fold and stack the t-shirts",
+   "left": {
+    "offset": 71.6,
+    "low": 62.7,
+    "high": 87.5,
+    "sure": true,
+    "explained": 0.222,
+    "stored": 0.157,
+    "why": ""
+   },
+   "right": {
+    "offset": 62.3,
+    "low": 43.8,
+    "high": 73.2,
+    "sure": true,
+    "explained": 0.24,
+    "stored": 0.204,
+    "why": ""
+   }
+  },
+  "11110": {
+   "task": "place the plates into the plastic bin on the countertop",
+   "left": {
+    "offset": 70.0,
+    "low": 67.0,
+    "high": 73.2,
+    "sure": true,
+    "explained": 0.56,
+    "stored": 0.381,
+    "why": ""
+   },
+   "right": {
+    "offset": 60.8,
+    "low": 56.2,
+    "high": 65.7,
+    "sure": true,
+    "explained": 0.234,
+    "stored": 0.03,
+    "why": ""
+   }
+  },
+  "12749": {
+   "task": "place and organize the cleaning sponges onto the shelf",
+   "left": {
+    "offset": -25.5,
+    "low": -30.4,
+    "high": -20.1,
+    "sure": true,
+    "explained": 0.377,
+    "stored": 0.363,
+    "why": ""
+   },
+   "right": {
+    "offset": -36.6,
+    "low": -47.0,
+    "high": -28.2,
+    "sure": true,
+    "explained": 0.2,
+    "stored": 0.177,
+    "why": ""
+   }
+  },
+  "12780": {
+   "task": "put the screwdriver in the bin",
+   "left": {
+    "offset": -325.9,
+    "low": -338.8,
+    "high": 161.3,
+    "sure": false,
+    "explained": 0.001,
+    "stored": -0.0,
+    "why": "the log does not explain this video"
+   },
+   "right": {
+    "offset": 78.3,
+    "low": 62.1,
+    "high": 97.8,
+    "sure": true,
+    "explained": 0.476,
+    "stored": 0.402,
+    "why": ""
+   }
+  },
+  "12788": {
+   "task": "roll the towels",
+   "left": {
+    "offset": 88.6,
+    "low": 79.8,
+    "high": 96.4,
+    "sure": true,
+    "explained": 0.469,
+    "stored": 0.297,
+    "why": ""
+   },
+   "right": {
+    "offset": 85.0,
+    "low": 76.7,
+    "high": 93.4,
+    "sure": true,
+    "explained": 0.388,
+    "stored": 0.259,
+    "why": ""
+   }
+  },
+  "12761": {
+   "task": "place the plates into the plastic bin on the countertop",
+   "left": {
+    "offset": -18.7,
+    "low": -25.7,
+    "high": -11.4,
+    "sure": true,
+    "explained": 0.508,
+    "stored": 0.506,
+    "why": ""
+   },
+   "right": {
+    "offset": -20.4,
+    "low": -25.6,
+    "high": -15.2,
+    "sure": true,
+    "explained": 0.517,
+    "stored": 0.513,
+    "why": ""
+   }
+  },
+  "14393": {
+   "task": "place the bread",
+   "left": {
+    "offset": 87.1,
+    "low": 71.3,
+    "high": 109.8,
+    "sure": true,
+    "explained": 0.452,
+    "stored": 0.344,
+    "why": ""
+   },
+   "right": {
+    "offset": 88.2,
+    "low": 71.2,
+    "high": 116.1,
+    "sure": true,
+    "explained": 0.318,
+    "stored": 0.256,
+    "why": ""
+   }
+  },
+  "14433": {
+   "task": "set up the chess pieces on the board",
+   "left": {
+    "offset": 93.2,
+    "low": 86.6,
+    "high": 101.4,
+    "sure": true,
+    "explained": 0.526,
+    "stored": 0.46,
+    "why": ""
+   },
+   "right": {
+    "offset": 69.5,
+    "low": 62.0,
+    "high": 76.2,
+    "sure": true,
+    "explained": 0.472,
+    "stored": 0.402,
+    "why": ""
+   }
+  },
+  "14412": {
+   "task": "put the keys on the keyring",
+   "left": {
+    "offset": 73.7,
+    "low": 68.5,
+    "high": 79.9,
+    "sure": true,
+    "explained": 0.59,
+    "stored": 0.497,
+    "why": ""
+   },
+   "right": {
+    "offset": 62.7,
+    "low": 49.5,
+    "high": 75.8,
+    "sure": true,
+    "explained": 0.329,
+    "stored": 0.25,
+    "why": ""
+   }
+  },
+  "14430": {
+   "task": "screw on the bottle caps",
+   "left": {
+    "offset": 66.6,
+    "low": 55.2,
+    "high": 97.7,
+    "sure": false,
+    "explained": -0.021,
+    "stored": -0.082,
+    "why": "the log does not explain this video"
+   },
+   "right": {
+    "offset": 65.3,
+    "low": 58.4,
+    "high": 68.6,
+    "sure": true,
+    "explained": 0.655,
+    "stored": 0.474,
+    "why": ""
+   }
+  },
+  "15967": {
+   "task": "unload the plates from the dish rack",
+   "left": {
+    "offset": 69.3,
+    "low": 67.1,
+    "high": 72.1,
+    "sure": false,
+    "explained": 0.07,
+    "stored": 0.02,
+    "why": "the log does not explain this video"
+   },
+   "right": {
+    "offset": 64.9,
+    "low": 58.2,
+    "high": 69.7,
+    "sure": true,
+    "explained": 0.44,
+    "stored": 0.349,
+    "why": ""
+   }
+  },
+  "15955": {
+   "task": "stack the hats",
+   "left": {
+    "offset": 61.3,
+    "low": 51.2,
+    "high": 72.1,
+    "sure": true,
+    "explained": 0.605,
+    "stored": 0.541,
+    "why": ""
+   },
+   "right": {
+    "offset": 94.7,
+    "low": 88.8,
+    "high": 99.3,
+    "sure": true,
+    "explained": 0.459,
+    "stored": 0.302,
+    "why": ""
+   }
+  },
+  "15861": {
+   "task": "fold and stack the skirts",
+   "left": {
+    "offset": 60.4,
+    "low": 51.5,
+    "high": 70.9,
+    "sure": true,
+    "explained": 0.131,
+    "stored": 0.069,
+    "why": ""
+   },
+   "right": {
+    "offset": 64.5,
+    "low": 55.5,
+    "high": 74.4,
+    "sure": true,
+    "explained": 0.244,
+    "stored": 0.178,
+    "why": ""
+   }
+  },
+  "15895": {
+   "task": "pack the cookies",
+   "left": {
+    "offset": 61.1,
+    "low": 48.1,
+    "high": 87.7,
+    "sure": false,
+    "explained": 0.073,
+    "stored": 0.06,
+    "why": "the log does not explain this video"
+   },
+   "right": {
+    "offset": 51.7,
+    "low": 42.6,
+    "high": 60.3,
+    "sure": true,
+    "explained": 0.736,
+    "stored": 0.69,
+    "why": ""
+   }
+  },
+  "17599": {
+   "task": "take the snacks out of the paper bag",
+   "left": {
+    "offset": -10.1,
+    "low": -15.6,
+    "high": -5.1,
+    "sure": true,
+    "explained": 0.339,
+    "stored": 0.339,
+    "why": ""
+   },
+   "right": {
+    "offset": -10.5,
+    "low": -16.9,
+    "high": -5.5,
+    "sure": true,
+    "explained": 0.556,
+    "stored": 0.556,
+    "why": ""
+   }
+  },
+  "17583": {
+   "task": "set up the chess pieces on the board",
+   "left": {
+    "offset": 87.7,
+    "low": 63.0,
+    "high": 98.7,
+    "sure": true,
+    "explained": 0.354,
+    "stored": 0.321,
+    "why": ""
+   },
+   "right": {
+    "offset": 74.8,
+    "low": 67.6,
+    "high": 82.3,
+    "sure": true,
+    "explained": 0.471,
+    "stored": 0.408,
+    "why": ""
+   }
+  },
+  "17586": {
+   "task": "sort the legos into containers by color",
+   "left": {
+    "offset": -6.1,
+    "low": -9.6,
+    "high": -2.5,
+    "sure": true,
+    "explained": 0.511,
+    "stored": 0.511,
+    "why": ""
+   },
+   "right": {
+    "offset": -12.5,
+    "low": -21.0,
+    "high": -7.5,
+    "sure": true,
+    "explained": 0.36,
+    "stored": 0.36,
+    "why": ""
+   }
+  },
+  "17592": {
+   "task": "sort the tools into containers",
+   "left": {
+    "offset": 47.5,
+    "low": 39.2,
+    "high": 71.2,
+    "sure": true,
+    "explained": 0.268,
+    "stored": 0.211,
+    "why": ""
+   },
+   "right": {
+    "offset": 75.1,
+    "low": 71.3,
+    "high": 79.1,
+    "sure": true,
+    "explained": 0.518,
+    "stored": 0.384,
+    "why": ""
+   }
+  },
+  "19110": {
+   "task": "take the phone out of the phone case",
+   "left": {
+    "offset": 70.0,
+    "low": 59.4,
+    "high": 80.8,
+    "sure": true,
+    "explained": 0.444,
+    "stored": 0.371,
+    "why": ""
+   },
+   "right": {
+    "offset": 75.2,
+    "low": 55.2,
+    "high": 94.6,
+    "sure": true,
+    "explained": 0.241,
+    "stored": 0.152,
+    "why": ""
+   }
+  },
+  "19012": {
+   "task": "fold and stack the t-shirts",
+   "left": {
+    "offset": 87.0,
+    "low": 56.5,
+    "high": 100.7,
+    "sure": true,
+    "explained": 0.223,
+    "stored": 0.068,
+    "why": ""
+   },
+   "right": {
+    "offset": 63.8,
+    "low": 55.2,
+    "high": 73.2,
+    "sure": true,
+    "explained": 0.385,
+    "stored": 0.324,
+    "why": ""
+   }
+  },
+  "19036": {
+   "task": "load the plates into the dish rack",
+   "left": {
+    "offset": 55.9,
+    "low": 45.5,
+    "high": 62.4,
+    "sure": true,
+    "explained": 0.482,
+    "stored": 0.423,
+    "why": ""
+   },
+   "right": {
+    "offset": 82.9,
+    "low": 75.2,
+    "high": 88.0,
+    "sure": true,
+    "explained": 0.471,
+    "stored": 0.311,
+    "why": ""
+   }
+  },
+  "19044": {
+   "task": "pack the chocolate",
+   "left": {
+    "offset": 37.8,
+    "low": 25.1,
+    "high": 100.7,
+    "sure": false,
+    "explained": 0.088,
+    "stored": 0.082,
+    "why": "the log does not explain this video"
+   },
+   "right": {
+    "offset": 87.0,
+    "low": 80.0,
+    "high": 93.6,
+    "sure": true,
+    "explained": 0.588,
+    "stored": 0.517,
+    "why": ""
+   }
+  },
+  "20686": {
+   "task": "pack the takeout coffee",
+   "left": {
+    "offset": 83.2,
+    "low": 72.4,
+    "high": 93.2,
+    "sure": true,
+    "explained": 0.57,
+    "stored": 0.49,
+    "why": ""
+   },
+   "right": {
+    "offset": 91.1,
+    "low": 79.5,
+    "high": 101.9,
+    "sure": true,
+    "explained": 0.388,
+    "stored": 0.308,
+    "why": ""
+   }
+  },
+  "20724": {
+   "task": "remove the pillowcase from the pillow",
+   "left": {
+    "offset": 64.4,
+    "low": 60.2,
+    "high": 68.1,
+    "sure": true,
+    "explained": 0.484,
+    "stored": 0.364,
+    "why": ""
+   },
+   "right": {
+    "offset": 77.4,
+    "low": 70.4,
+    "high": 84.7,
+    "sure": true,
+    "explained": 0.463,
+    "stored": 0.358,
+    "why": ""
+   }
+  },
+  "20696": {
+   "task": "place the flowers into the vase",
+   "left": {
+    "offset": 71.0,
+    "low": 63.9,
+    "high": 77.3,
+    "sure": true,
+    "explained": 0.601,
+    "stored": 0.491,
+    "why": ""
+   },
+   "right": {
+    "offset": 68.7,
+    "low": 60.0,
+    "high": 80.9,
+    "sure": true,
+    "explained": 0.465,
+    "stored": 0.373,
+    "why": ""
+   }
+  },
+  "20737": {
+   "task": "sort the legos into containers by color",
+   "left": {
+    "offset": 69.5,
+    "low": 61.9,
+    "high": 78.3,
+    "sure": true,
+    "explained": 0.407,
+    "stored": 0.328,
+    "why": ""
+   },
+   "right": {
+    "offset": 68.9,
+    "low": 60.5,
+    "high": 77.6,
+    "sure": true,
+    "explained": 0.303,
+    "stored": 0.257,
+    "why": ""
+   }
+  },
+  "22166": {
+   "task": "fold and stack the t-shirts",
+   "left": {
+    "offset": 75.8,
+    "low": 69.8,
+    "high": 82.1,
+    "sure": true,
+    "explained": 0.356,
+    "stored": 0.216,
+    "why": ""
+   },
+   "right": {
+    "offset": 72.6,
+    "low": 63.6,
+    "high": 84.7,
+    "sure": true,
+    "explained": 0.255,
+    "stored": 0.142,
+    "why": ""
+   }
+  },
+  "22176": {
+   "task": "fold the paper box",
+   "left": {
+    "offset": 69.4,
+    "low": 61.1,
+    "high": 79.6,
+    "sure": true,
+    "explained": 0.496,
+    "stored": 0.378,
+    "why": ""
+   },
+   "right": {
+    "offset": 80.0,
+    "low": 69.9,
+    "high": 92.0,
+    "sure": true,
+    "explained": 0.186,
+    "stored": 0.075,
+    "why": ""
+   }
+  },
+  "22255": {
+   "task": "stack the hats",
+   "left": {
+    "offset": 69.1,
+    "low": 57.2,
+    "high": 80.4,
+    "sure": true,
+    "explained": 0.327,
+    "stored": 0.259,
+    "why": ""
+   },
+   "right": {
+    "offset": 65.5,
+    "low": 27.6,
+    "high": 80.4,
+    "sure": false,
+    "explained": -0.032,
+    "stored": -0.133,
+    "why": "the log does not explain this video"
+   }
+  },
+  "22221": {
+   "task": "put the credit cards into the card holder",
+   "left": {
+    "offset": 74.5,
+    "low": 61.9,
+    "high": 85.9,
+    "sure": true,
+    "explained": 0.373,
+    "stored": 0.259,
+    "why": ""
+   },
+   "right": {
+    "offset": 68.0,
+    "low": 58.7,
+    "high": 75.5,
+    "sure": true,
+    "explained": 0.395,
+    "stored": 0.295,
+    "why": ""
+   }
+  },
+  "23793": {
+   "task": "distribute texas hold em gaming equipment",
+   "left": {
+    "offset": 98.2,
+    "low": 92.6,
+    "high": 101.7,
+    "sure": true,
+    "explained": 0.399,
+    "stored": 0.225,
+    "why": ""
+   },
+   "right": {
+    "offset": 91.1,
+    "low": 79.3,
+    "high": 99.4,
+    "sure": true,
+    "explained": 0.57,
+    "stored": 0.452,
+    "why": ""
+   }
+  },
+  "23892": {
+   "task": "sort the tools into containers",
+   "left": {
+    "offset": 62.8,
+    "low": 55.9,
+    "high": 69.6,
+    "sure": true,
+    "explained": 0.393,
+    "stored": 0.353,
+    "why": ""
+   },
+   "right": {
+    "offset": 59.6,
+    "low": 54.8,
+    "high": 65.5,
+    "sure": true,
+    "explained": 0.483,
+    "stored": 0.4,
+    "why": ""
+   }
+  },
+  "23908": {
+   "task": "unlock with the key",
+   "left": {
+    "offset": 66.0,
+    "low": 52.3,
+    "high": 92.4,
+    "sure": true,
+    "explained": 0.284,
+    "stored": 0.178,
+    "why": ""
+   },
+   "right": {
+    "offset": 66.4,
+    "low": 58.5,
+    "high": 74.3,
+    "sure": true,
+    "explained": 0.378,
+    "stored": 0.274,
+    "why": ""
+   }
+  },
+  "23855": {
+   "task": "place the utensils on the paper napkin and roll it up",
+   "left": {
+    "offset": -20.7,
+    "low": -31.6,
+    "high": -1.2,
+    "sure": true,
+    "explained": 0.334,
+    "stored": 0.33,
+    "why": ""
+   },
+   "right": {
+    "offset": -8.2,
+    "low": -17.0,
+    "high": -0.4,
+    "sure": true,
+    "explained": 0.364,
+    "stored": 0.364,
+    "why": ""
+   }
+  },
+  "25388": {
+   "task": "remove the tank top from the hanger",
+   "left": {
+    "offset": 78.6,
+    "low": 72.9,
+    "high": 82.8,
+    "sure": true,
+    "explained": 0.52,
+    "stored": 0.376,
+    "why": ""
+   },
+   "right": {
+    "offset": 73.3,
+    "low": 64.2,
+    "high": 84.3,
+    "sure": true,
+    "explained": 0.602,
+    "stored": 0.436,
+    "why": ""
+   }
+  },
+  "25325": {
+   "task": "fold the napkin into a case and place the utensils inside",
+   "left": {
+    "offset": 51.3,
+    "low": 32.0,
+    "high": 81.3,
+    "sure": false,
+    "explained": -0.0,
+    "stored": -0.079,
+    "why": "the log does not explain this video"
+   },
+   "right": {
+    "offset": 44.9,
+    "low": -6.9,
+    "high": 90.2,
+    "sure": false,
+    "explained": -0.354,
+    "stored": -0.385,
+    "why": "the log does not explain this video"
+   }
+  },
+  "25361": {
+   "task": "place the fruits into the plastic bag",
+   "left": {
+    "offset": 3.7,
+    "low": -3.1,
+    "high": 11.7,
+    "sure": true,
+    "explained": 0.216,
+    "stored": 0.216,
+    "why": ""
+   },
+   "right": {
+    "offset": 14.8,
+    "low": 2.4,
+    "high": 28.3,
+    "sure": true,
+    "explained": 0.218,
+    "stored": 0.218,
+    "why": ""
+   }
+  },
+  "25418": {
+   "task": "unlock the padlock with the key",
+   "left": {
+    "offset": 72.2,
+    "low": 63.8,
+    "high": 78.8,
+    "sure": true,
+    "explained": 0.419,
+    "stored": 0.367,
+    "why": ""
+   },
+   "right": {
+    "offset": 65.1,
+    "low": 59.7,
+    "high": 69.7,
+    "sure": true,
+    "explained": 0.457,
+    "stored": 0.387,
+    "why": ""
+   }
+  },
+  "26988": {
+   "task": "pack up the badminton gear",
+   "left": {
+    "offset": 58.8,
+    "low": 44.9,
+    "high": 70.7,
+    "sure": true,
+    "explained": 0.244,
+    "stored": 0.188,
+    "why": ""
+   },
+   "right": {
+    "offset": 75.3,
+    "low": 67.8,
+    "high": 92.9,
+    "sure": true,
+    "explained": 0.622,
+    "stored": 0.505,
+    "why": ""
+   }
+  },
+  "27027": {
+   "task": "roll out the dumpling wrappers from the dough",
+   "left": {
+    "offset": 65.7,
+    "low": 52.3,
+    "high": 75.3,
+    "sure": true,
+    "explained": 0.414,
+    "stored": 0.322,
+    "why": ""
+   },
+   "right": {
+    "offset": 68.9,
+    "low": 64.4,
+    "high": 73.1,
+    "sure": true,
+    "explained": 0.646,
+    "stored": 0.46,
+    "why": ""
+   }
+  },
+  "26970": {
+   "task": "install the water faucets",
+   "left": {
+    "offset": 70.3,
+    "low": 64.8,
+    "high": 76.7,
+    "sure": true,
+    "explained": 0.733,
+    "stored": 0.603,
+    "why": ""
+   },
+   "right": {
+    "offset": 69.7,
+    "low": 63.3,
+    "high": 76.5,
+    "sure": true,
+    "explained": 0.763,
+    "stored": 0.645,
+    "why": ""
+   }
+  },
+  "26981": {
+   "task": "organize the mixed jewelry",
+   "left": {
+    "offset": 75.6,
+    "low": 51.2,
+    "high": 94.5,
+    "sure": true,
+    "explained": 0.431,
+    "stored": 0.396,
+    "why": ""
+   },
+   "right": {
+    "offset": 88.8,
+    "low": 78.5,
+    "high": 100.0,
+    "sure": true,
+    "explained": 0.515,
+    "stored": 0.442,
+    "why": ""
+   }
+  },
+  "28660": {
+   "task": "remove the keys from the keyring",
+   "left": {
+    "offset": 70.9,
+    "low": 65.6,
+    "high": 75.9,
+    "sure": true,
+    "explained": 0.484,
+    "stored": 0.401,
+    "why": ""
+   },
+   "right": {
+    "offset": 63.9,
+    "low": 57.3,
+    "high": 71.1,
+    "sure": true,
+    "explained": 0.529,
+    "stored": 0.462,
+    "why": ""
+   }
+  },
+  "28618": {
+   "task": "organize the makeup",
+   "left": {
+    "offset": 92.9,
+    "low": 86.7,
+    "high": 96.4,
+    "sure": true,
+    "explained": 0.433,
+    "stored": 0.34,
+    "why": ""
+   },
+   "right": {
+    "offset": 42.4,
+    "low": 36.7,
+    "high": 97.1,
+    "sure": true,
+    "explained": 0.305,
+    "stored": 0.227,
+    "why": ""
+   }
+  },
+  "28596": {
+   "task": "fold and stack the t-shirts",
+   "left": {
+    "offset": 79.9,
+    "low": 75.3,
+    "high": 86.6,
+    "sure": true,
+    "explained": 0.482,
+    "stored": 0.335,
+    "why": ""
+   },
+   "right": {
+    "offset": 86.2,
+    "low": 78.6,
+    "high": 95.0,
+    "sure": true,
+    "explained": 0.45,
+    "stored": 0.318,
+    "why": ""
+   }
+  },
+  "28641": {
+   "task": "place the snacks into the paper bag",
+   "left": {
+    "offset": 75.2,
+    "low": 69.1,
+    "high": 83.3,
+    "sure": true,
+    "explained": 0.32,
+    "stored": 0.263,
+    "why": ""
+   },
+   "right": {
+    "offset": 79.8,
+    "low": 61.3,
+    "high": 100.5,
+    "sure": true,
+    "explained": 0.341,
+    "stored": 0.246,
+    "why": ""
+   }
+  },
+  "30144": {
+   "task": "place the coffee filter in the dripper",
+   "left": {
+    "offset": 67.8,
+    "low": 55.0,
+    "high": 79.8,
+    "sure": true,
+    "explained": 0.49,
+    "stored": 0.403,
+    "why": ""
+   },
+   "right": {
+    "offset": 99.1,
+    "low": -3.1,
+    "high": 124.4,
+    "sure": false,
+    "explained": 0.154,
+    "stored": 0.014,
+    "why": "too little motion to pin the offset down"
+   }
+  },
+  "30149": {
+   "task": "place the glasses into the tray",
+   "left": {
+    "offset": -14.5,
+    "low": -17.9,
+    "high": -11.7,
+    "sure": true,
+    "explained": 0.542,
+    "stored": 0.542,
+    "why": ""
+   },
+   "right": {
+    "offset": -9.9,
+    "low": -16.4,
+    "high": -4.8,
+    "sure": true,
+    "explained": 0.495,
+    "stored": 0.495,
+    "why": ""
+   }
+  },
+  "30125": {
+   "task": "lock with the key",
+   "left": {
+    "offset": 65.3,
+    "low": 59.7,
+    "high": 69.7,
+    "sure": true,
+    "explained": 0.61,
+    "stored": 0.47,
+    "why": ""
+   },
+   "right": {
+    "offset": 77.3,
+    "low": 68.8,
+    "high": 85.6,
+    "sure": true,
+    "explained": 0.546,
+    "stored": 0.394,
+    "why": ""
+   }
+  },
+  "30126": {
+   "task": "open the pen caps",
+   "left": {
+    "offset": 77.8,
+    "low": 55.8,
+    "high": 90.6,
+    "sure": true,
+    "explained": 0.482,
+    "stored": 0.346,
+    "why": ""
+   },
+   "right": {
+    "offset": 80.0,
+    "low": 73.3,
+    "high": 87.3,
+    "sure": true,
+    "explained": 0.724,
+    "stored": 0.589,
+    "why": ""
+   }
+  },
+  "31741": {
+   "task": "fold and stack the t-shirts",
+   "left": {
+    "offset": 60.9,
+    "low": 55.9,
+    "high": 65.8,
+    "sure": true,
+    "explained": 0.348,
+    "stored": 0.253,
+    "why": ""
+   },
+   "right": {
+    "offset": 73.0,
+    "low": 67.6,
+    "high": 80.7,
+    "sure": true,
+    "explained": 0.232,
+    "stored": 0.111,
+    "why": ""
+   }
+  },
+  "31798": {
+   "task": "put the files into the folder",
+   "left": {
+    "offset": -23.6,
+    "low": -32.1,
+    "high": -12.3,
+    "sure": true,
+    "explained": 0.265,
+    "stored": 0.251,
+    "why": ""
+   },
+   "right": {
+    "offset": -32.0,
+    "low": -45.1,
+    "high": -17.4,
+    "sure": true,
+    "explained": 0.124,
+    "stored": 0.106,
+    "why": ""
+   }
+  },
+  "31849": {
+   "task": "untangle the cables",
+   "left": {
+    "offset": 66.6,
+    "low": 63.0,
+    "high": 70.0,
+    "sure": true,
+    "explained": 0.484,
+    "stored": 0.408,
+    "why": ""
+   },
+   "right": {
+    "offset": 70.3,
+    "low": 65.7,
+    "high": 77.5,
+    "sure": true,
+    "explained": 0.396,
+    "stored": 0.286,
+    "why": ""
+   }
+  },
+  "31770": {
+   "task": "pack the chocolate",
+   "left": {
+    "offset": 98.9,
+    "low": 91.4,
+    "high": 105.0,
+    "sure": true,
+    "explained": 0.415,
+    "stored": 0.289,
+    "why": ""
+   },
+   "right": {
+    "offset": 73.4,
+    "low": 66.4,
+    "high": 82.1,
+    "sure": true,
+    "explained": 0.311,
+    "stored": 0.257,
+    "why": ""
+   }
+  },
+  "33258": {
+   "task": "fold and stack the t-shirts",
+   "left": {
+    "offset": 73.1,
+    "low": 63.4,
+    "high": 83.0,
+    "sure": true,
+    "explained": 0.151,
+    "stored": 0.043,
+    "why": ""
+   },
+   "right": {
+    "offset": 89.9,
+    "low": 74.3,
+    "high": 95.0,
+    "sure": true,
+    "explained": 0.362,
+    "stored": 0.271,
+    "why": ""
+   }
+  },
+  "33280": {
+   "task": "organize the makeup",
+   "left": {
+    "offset": 68.9,
+    "low": 65.2,
+    "high": 72.3,
+    "sure": true,
+    "explained": 0.446,
+    "stored": 0.326,
+    "why": ""
+   },
+   "right": {
+    "offset": 86.7,
+    "low": 75.1,
+    "high": 101.9,
+    "sure": true,
+    "explained": 0.46,
+    "stored": 0.322,
+    "why": ""
+   }
+  },
+  "33247": {
+   "task": "fold and stack the long sleeve shirts",
+   "left": {
+    "offset": 84.5,
+    "low": 76.0,
+    "high": 94.8,
+    "sure": true,
+    "explained": 0.415,
+    "stored": 0.291,
+    "why": ""
+   },
+   "right": {
+    "offset": 76.4,
+    "low": 71.2,
+    "high": 85.0,
+    "sure": true,
+    "explained": 0.466,
+    "stored": 0.376,
+    "why": ""
+   }
+  },
+  "33350": {
+   "task": "throw the plastic bottles in the bin",
+   "left": {
+    "offset": -21.8,
+    "low": -27.8,
+    "high": -16.4,
+    "sure": true,
+    "explained": 0.473,
+    "stored": 0.465,
+    "why": ""
+   },
+   "right": {
+    "offset": -24.5,
+    "low": -45.8,
+    "high": -13.3,
+    "sure": true,
+    "explained": 0.54,
+    "stored": 0.531,
+    "why": ""
+   }
+  },
+  "34913": {
+   "task": "lock with the key",
+   "left": {
+    "offset": 67.0,
+    "low": 59.5,
+    "high": 77.4,
+    "sure": true,
+    "explained": 0.578,
+    "stored": 0.456,
+    "why": ""
+   },
+   "right": {
+    "offset": 69.2,
+    "low": 63.4,
+    "high": 75.2,
+    "sure": true,
+    "explained": 0.523,
+    "stored": 0.318,
+    "why": ""
+   }
+  },
+  "34976": {
+   "task": "sort the legos into containers by color",
+   "left": {
+    "offset": 72.1,
+    "low": 68.4,
+    "high": 76.7,
+    "sure": true,
+    "explained": 0.531,
+    "stored": 0.425,
+    "why": ""
+   },
+   "right": {
+    "offset": 63.6,
+    "low": 58.5,
+    "high": 68.7,
+    "sure": true,
+    "explained": 0.414,
+    "stored": 0.33,
+    "why": ""
+   }
+  },
+  "34907": {
+   "task": "insert the wireless bluetooth earbuds into the charging case",
+   "left": {
+    "offset": 63.7,
+    "low": 57.2,
+    "high": 68.3,
+    "sure": true,
+    "explained": 0.389,
+    "stored": 0.334,
+    "why": ""
+   },
+   "right": {
+    "offset": 65.5,
+    "low": 59.3,
+    "high": 71.4,
+    "sure": true,
+    "explained": 0.552,
+    "stored": 0.483,
+    "why": ""
+   }
+  },
+  "34966": {
+   "task": "roll the ties",
+   "left": {
+    "offset": 49.6,
+    "low": 39.8,
+    "high": 59.4,
+    "sure": true,
+    "explained": 0.55,
+    "stored": 0.489,
+    "why": ""
+   },
+   "right": {
+    "offset": 54.5,
+    "low": 47.4,
+    "high": 61.5,
+    "sure": true,
+    "explained": 0.546,
+    "stored": 0.47,
+    "why": ""
+   }
+  },
+  "36436": {
+   "task": "pack the takeout coffee",
+   "left": {
+    "offset": 72.3,
+    "low": 61.8,
+    "high": 82.5,
+    "sure": true,
+    "explained": 0.453,
+    "stored": 0.374,
+    "why": ""
+   },
+   "right": {
+    "offset": 65.5,
+    "low": 59.7,
+    "high": 76.5,
+    "sure": true,
+    "explained": 0.548,
+    "stored": 0.399,
+    "why": ""
+   }
+  },
+  "36467": {
+   "task": "put the plastic bottles in the bin",
+   "left": {
+    "offset": 75.4,
+    "low": 57.2,
+    "high": 95.8,
+    "sure": true,
+    "explained": 0.664,
+    "stored": 0.595,
+    "why": ""
+   },
+   "right": {
+    "offset": 56.0,
+    "low": 39.2,
+    "high": 68.5,
+    "sure": true,
+    "explained": 0.53,
+    "stored": 0.509,
+    "why": ""
+   }
+  },
+  "36492": {
+   "task": "stack the books and files",
+   "left": {
+    "offset": -3.9,
+    "low": -15.0,
+    "high": 4.2,
+    "sure": true,
+    "explained": 0.407,
+    "stored": 0.407,
+    "why": ""
+   },
+   "right": {
+    "offset": -0.9,
+    "low": -12.7,
+    "high": 9.8,
+    "sure": true,
+    "explained": 0.398,
+    "stored": 0.398,
+    "why": ""
+   }
+  },
+  "36501": {
+   "task": "tie the shoes",
+   "left": {
+    "offset": 93.0,
+    "low": 87.6,
+    "high": 98.9,
+    "sure": true,
+    "explained": 0.29,
+    "stored": 0.174,
+    "why": ""
+   },
+   "right": {
+    "offset": 76.0,
+    "low": 52.0,
+    "high": 91.8,
+    "sure": true,
+    "explained": 0.246,
+    "stored": 0.179,
+    "why": ""
+   }
+  },
+  "38090": {
+   "task": "place the shorts on the hanger",
+   "left": {
+    "offset": 66.9,
+    "low": 59.8,
+    "high": 73.9,
+    "sure": true,
+    "explained": 0.507,
+    "stored": 0.405,
+    "why": ""
+   },
+   "right": {
+    "offset": 62.7,
+    "low": 43.7,
+    "high": 77.9,
+    "sure": true,
+    "explained": 0.244,
+    "stored": 0.153,
+    "why": ""
+   }
+  },
+  "38130": {
+   "task": "stack the books and files",
+   "left": {
+    "offset": -12.7,
+    "low": -18.5,
+    "high": -7.4,
+    "sure": true,
+    "explained": 0.342,
+    "stored": 0.342,
+    "why": ""
+   },
+   "right": {
+    "offset": -7.0,
+    "low": -13.9,
+    "high": 0.3,
+    "sure": true,
+    "explained": 0.28,
+    "stored": 0.28,
+    "why": ""
+   }
+  },
+  "38066": {
+   "task": "organize the condiment bottles",
+   "left": {
+    "offset": 61.7,
+    "low": 45.4,
+    "high": 77.6,
+    "sure": true,
+    "explained": 0.295,
+    "stored": 0.258,
+    "why": ""
+   },
+   "right": {
+    "offset": 68.7,
+    "low": 54.8,
+    "high": 84.5,
+    "sure": true,
+    "explained": 0.266,
+    "stored": 0.222,
+    "why": ""
+   }
+  },
+  "38110": {
+   "task": "remove the keys from the keyring",
+   "left": {
+    "offset": 64.1,
+    "low": 45.1,
+    "high": 73.9,
+    "sure": true,
+    "explained": 0.462,
+    "stored": 0.393,
+    "why": ""
+   },
+   "right": {
+    "offset": 71.9,
+    "low": 68.6,
+    "high": 77.5,
+    "sure": true,
+    "explained": 0.52,
+    "stored": 0.454,
+    "why": ""
+   }
+  },
+  "39574": {
+   "task": "load the staples into the stapler",
+   "left": {
+    "offset": -28.5,
+    "low": -37.6,
+    "high": -17.6,
+    "sure": true,
+    "explained": 0.447,
+    "stored": 0.432,
+    "why": ""
+   },
+   "right": {
+    "offset": -21.6,
+    "low": -29.8,
+    "high": -13.1,
+    "sure": true,
+    "explained": 0.5,
+    "stored": 0.493,
+    "why": ""
+   }
+  },
+  "39617": {
+   "task": "put the plastic bottles in the bin",
+   "left": {
+    "offset": 66.7,
+    "low": 57.1,
+    "high": 78.3,
+    "sure": true,
+    "explained": 0.296,
+    "stored": 0.187,
+    "why": ""
+   },
+   "right": {
+    "offset": 74.9,
+    "low": 70.9,
+    "high": 81.6,
+    "sure": true,
+    "explained": 0.362,
+    "stored": 0.205,
+    "why": ""
+   }
+  },
+  "39645": {
+   "task": "take the credit cards out of the card holder",
+   "left": {
+    "offset": 71.2,
+    "low": 66.7,
+    "high": 79.2,
+    "sure": true,
+    "explained": 0.533,
+    "stored": 0.357,
+    "why": ""
+   },
+   "right": {
+    "offset": 69.6,
+    "low": 66.6,
+    "high": 73.9,
+    "sure": true,
+    "explained": 0.718,
+    "stored": 0.537,
+    "why": ""
+   }
+  },
+  "39636": {
+   "task": "sort the legos into containers by color",
+   "left": {
+    "offset": 76.3,
+    "low": 72.5,
+    "high": 81.2,
+    "sure": true,
+    "explained": 0.507,
+    "stored": 0.401,
+    "why": ""
+   },
+   "right": {
+    "offset": 71.3,
+    "low": 67.0,
+    "high": 76.0,
+    "sure": true,
+    "explained": 0.549,
+    "stored": 0.44,
+    "why": ""
+   }
+  },
+  "41190": {
+   "task": "fold and stack the t-shirts",
+   "left": {
+    "offset": 72.1,
+    "low": 64.7,
+    "high": 81.9,
+    "sure": true,
+    "explained": 0.401,
+    "stored": 0.233,
+    "why": ""
+   },
+   "right": {
+    "offset": 72.0,
+    "low": 68.1,
+    "high": 76.4,
+    "sure": true,
+    "explained": 0.455,
+    "stored": 0.341,
+    "why": ""
+   }
+  },
+  "41264": {
+   "task": "remove the trousers from the hanger",
+   "left": {
+    "offset": 67.5,
+    "low": 63.2,
+    "high": 71.4,
+    "sure": true,
+    "explained": 0.49,
+    "stored": 0.442,
+    "why": ""
+   },
+   "right": {
+    "offset": 65.5,
+    "low": 63.6,
+    "high": 69.7,
+    "sure": true,
+    "explained": 0.279,
+    "stored": 0.222,
+    "why": ""
+   }
+  },
+  "41197": {
+   "task": "fold and stack the t-shirts",
+   "left": {
+    "offset": 59.5,
+    "low": 50.7,
+    "high": 66.7,
+    "sure": true,
+    "explained": 0.431,
+    "stored": 0.378,
+    "why": ""
+   },
+   "right": {
+    "offset": 67.6,
+    "low": 62.5,
+    "high": 73.2,
+    "sure": true,
+    "explained": 0.435,
+    "stored": 0.374,
+    "why": ""
+   }
+  },
+  "41260": {
+   "task": "remove the keys from the keyring",
+   "left": {
+    "offset": 64.5,
+    "low": 52.5,
+    "high": 71.8,
+    "sure": true,
+    "explained": 0.472,
+    "stored": 0.402,
+    "why": ""
+   },
+   "right": {
+    "offset": 73.8,
+    "low": 63.5,
+    "high": 82.9,
+    "sure": true,
+    "explained": 0.487,
+    "stored": 0.379,
+    "why": ""
+   }
+  },
+  "42915": {
+   "task": "sort the screws and nuts into containers",
+   "left": {
+    "offset": -15.4,
+    "low": -26.8,
+    "high": -6.2,
+    "sure": true,
+    "explained": 0.5,
+    "stored": 0.5,
+    "why": ""
+   },
+   "right": {
+    "offset": -13.8,
+    "low": -21.5,
+    "high": -3.5,
+    "sure": true,
+    "explained": 0.624,
+    "stored": 0.624,
+    "why": ""
+   }
+  },
+  "42932": {
+   "task": "unlock the padlock with the key",
+   "left": {
+    "offset": 67.8,
+    "low": 63.7,
+    "high": 71.6,
+    "sure": true,
+    "explained": 0.393,
+    "stored": 0.299,
+    "why": ""
+   },
+   "right": {
+    "offset": 72.0,
+    "low": 64.2,
+    "high": 81.3,
+    "sure": true,
+    "explained": 0.308,
+    "stored": 0.226,
+    "why": ""
+   }
+  },
+  "42817": {
+   "task": "build the wood block tower",
+   "left": {
+    "offset": 63.6,
+    "low": 45.0,
+    "high": 92.6,
+    "sure": true,
+    "explained": 0.236,
+    "stored": 0.15,
+    "why": ""
+   },
+   "right": {
+    "offset": 77.3,
+    "low": 66.4,
+    "high": 94.4,
+    "sure": false,
+    "explained": -0.079,
+    "stored": -0.231,
+    "why": "the log does not explain this video"
+   }
+  },
+  "42862": {
+   "task": "pack the takeout coffee",
+   "left": {
+    "offset": 59.6,
+    "low": 54.7,
+    "high": 69.4,
+    "sure": true,
+    "explained": 0.571,
+    "stored": 0.494,
+    "why": ""
+   },
+   "right": {
+    "offset": 60.4,
+    "low": 35.6,
+    "high": 87.3,
+    "sure": true,
+    "explained": 0.554,
+    "stored": 0.477,
+    "why": ""
+   }
+  },
+  "44796": {
+   "task": "pack the takeout coffee",
+   "left": {
+    "offset": 87.9,
+    "low": 64.8,
+    "high": 102.0,
+    "sure": true,
+    "explained": 0.361,
+    "stored": 0.275,
+    "why": ""
+   },
+   "right": {
+    "offset": 103.2,
+    "low": 88.5,
+    "high": 119.2,
+    "sure": true,
+    "explained": 0.284,
+    "stored": 0.213,
+    "why": ""
+   }
+  },
+  "44764": {
+   "task": "pack the luggage",
+   "left": {
+    "offset": 61.3,
+    "low": 56.0,
+    "high": 65.9,
+    "sure": true,
+    "explained": 0.363,
+    "stored": 0.271,
+    "why": ""
+   },
+   "right": {
+    "offset": 71.8,
+    "low": 67.3,
+    "high": 77.7,
+    "sure": true,
+    "explained": 0.515,
+    "stored": 0.387,
+    "why": ""
+   }
+  },
+  "44832": {
+   "task": "screw on the bottle caps",
+   "left": {
+    "offset": 70.8,
+    "low": 59.4,
+    "high": 80.5,
+    "sure": true,
+    "explained": 0.572,
+    "stored": 0.532,
+    "why": ""
+   },
+   "right": {
+    "offset": 37.5,
+    "low": 25.8,
+    "high": 50.3,
+    "sure": true,
+    "explained": 0.417,
+    "stored": 0.401,
+    "why": ""
+   }
+  },
+  "44781": {
+   "task": "take the phone out of the phone case",
+   "left": {
+    "offset": 75.3,
+    "low": 66.1,
+    "high": 86.9,
+    "sure": true,
+    "explained": 0.575,
+    "stored": 0.455,
+    "why": ""
+   },
+   "right": {
+    "offset": 87.7,
+    "low": 79.3,
+    "high": 93.1,
+    "sure": true,
+    "explained": 0.537,
+    "stored": 0.409,
+    "why": ""
+   }
+  },
+  "47724": {
+   "task": "lock with the key",
+   "left": {
+    "offset": 70.2,
+    "low": 59.4,
+    "high": 85.1,
+    "sure": true,
+    "explained": 0.204,
+    "stored": 0.06,
+    "why": ""
+   },
+   "right": {
+    "offset": 72.2,
+    "low": 67.7,
+    "high": 76.4,
+    "sure": true,
+    "explained": 0.599,
+    "stored": 0.469,
+    "why": ""
+   }
+  },
+  "47720": {
+   "task": "put the credit cards into the card holder",
+   "left": {
+    "offset": 63.1,
+    "low": 55.5,
+    "high": 68.2,
+    "sure": true,
+    "explained": 0.408,
+    "stored": 0.358,
+    "why": ""
+   },
+   "right": {
+    "offset": 62.5,
+    "low": 55.3,
+    "high": 68.7,
+    "sure": true,
+    "explained": 0.517,
+    "stored": 0.47,
+    "why": ""
+   }
+  },
+  "47685": {
+   "task": "set up the chess pieces on the board",
+   "left": {
+    "offset": 74.4,
+    "low": 64.5,
+    "high": 87.3,
+    "sure": true,
+    "explained": 0.293,
+    "stored": 0.245,
+    "why": ""
+   },
+   "right": {
+    "offset": 78.3,
+    "low": 72.9,
+    "high": 89.1,
+    "sure": true,
+    "explained": 0.542,
+    "stored": 0.398,
+    "why": ""
+   }
+  },
+  "47681": {
+   "task": "set up the chess pieces on the board",
+   "left": {
+    "offset": 85.7,
+    "low": 73.7,
+    "high": 92.1,
+    "sure": true,
+    "explained": 0.145,
+    "stored": 0.067,
+    "why": ""
+   },
+   "right": {
+    "offset": 74.8,
+    "low": 64.2,
+    "high": 89.0,
+    "sure": true,
+    "explained": 0.597,
+    "stored": 0.513,
+    "why": ""
+   }
+  },
+  "50115": {
+   "task": "fold and stack the t-shirts",
+   "left": {
+    "offset": 73.5,
+    "low": 59.9,
+    "high": 82.6,
+    "sure": true,
+    "explained": 0.329,
+    "stored": 0.255,
+    "why": ""
+   },
+   "right": {
+    "offset": 84.4,
+    "low": 72.2,
+    "high": 102.3,
+    "sure": true,
+    "explained": 0.292,
+    "stored": 0.164,
+    "why": ""
+   }
+  },
+  "50224": {
+   "task": "clean the litter box",
+   "left": {
+    "offset": 72.7,
+    "low": 62.0,
+    "high": 90.5,
+    "sure": true,
+    "explained": 0.512,
+    "stored": 0.424,
+    "why": ""
+   },
+   "right": {
+    "offset": 70.8,
+    "low": 64.0,
+    "high": 79.3,
+    "sure": true,
+    "explained": 0.329,
+    "stored": 0.192,
+    "why": ""
+   }
+  },
+  "50229": {
+   "task": "load the plates into the dish rack",
+   "left": {
+    "offset": -1.5,
+    "low": -7.3,
+    "high": 5.5,
+    "sure": true,
+    "explained": 0.476,
+    "stored": 0.476,
+    "why": ""
+   },
+   "right": {
+    "offset": 5.4,
+    "low": 0.9,
+    "high": 8.5,
+    "sure": true,
+    "explained": 0.566,
+    "stored": 0.566,
+    "why": ""
+   }
+  },
+  "50156": {
+   "task": "roll the socks",
+   "left": {
+    "offset": 70.4,
+    "low": 66.3,
+    "high": 75.9,
+    "sure": true,
+    "explained": 0.344,
+    "stored": 0.206,
+    "why": ""
+   },
+   "right": {
+    "offset": 71.6,
+    "low": 63.2,
+    "high": 78.0,
+    "sure": true,
+    "explained": 0.145,
+    "stored": 0.084,
+    "why": ""
+   }
+  },
+  "52958": {
+   "task": "place the letter into the envelope and seal it",
+   "left": {
+    "offset": -28.8,
+    "low": -44.7,
+    "high": -14.7,
+    "sure": true,
+    "explained": 0.246,
+    "stored": 0.239,
+    "why": ""
+   },
+   "right": {
+    "offset": -11.1,
+    "low": -19.8,
+    "high": -0.2,
+    "sure": true,
+    "explained": 0.331,
+    "stored": 0.331,
+    "why": ""
+   }
+  },
+  "52988": {
+   "task": "place the snacks into the paper bag",
+   "left": {
+    "offset": 400.0,
+    "low": 298.2,
+    "high": 400.0,
+    "sure": false,
+    "explained": 0.005,
+    "stored": -0.001,
+    "why": "the log does not explain this video"
+   },
+   "right": {
+    "offset": 88.4,
+    "low": 74.7,
+    "high": 97.7,
+    "sure": true,
+    "explained": 0.249,
+    "stored": 0.075,
+    "why": ""
+   }
+  },
+  "53091": {
+   "task": "fold and stack the t-shirts",
+   "left": {
+    "offset": 92.8,
+    "low": 82.7,
+    "high": 102.9,
+    "sure": true,
+    "explained": 0.396,
+    "stored": 0.237,
+    "why": ""
+   },
+   "right": {
+    "offset": 67.8,
+    "low": 58.3,
+    "high": 75.9,
+    "sure": true,
+    "explained": 0.422,
+    "stored": 0.341,
+    "why": ""
+   }
+  },
+  "52979": {
+   "task": "write a sentence on the whiteboard",
+   "left": {
+    "offset": 69.0,
+    "low": 62.0,
+    "high": 78.5,
+    "sure": true,
+    "explained": 0.473,
+    "stored": 0.338,
+    "why": ""
+   },
+   "right": {
+    "offset": 65.9,
+    "low": 60.6,
+    "high": 70.4,
+    "sure": true,
+    "explained": 0.524,
+    "stored": 0.35,
+    "why": ""
+   }
+  },
+  "55538": {
+   "task": "erase the whiteboard",
+   "left": {
+    "offset": 61.1,
+    "low": 51.7,
+    "high": 67.2,
+    "sure": true,
+    "explained": 0.342,
+    "stored": 0.313,
+    "why": ""
+   },
+   "right": {
+    "offset": 68.5,
+    "low": 62.1,
+    "high": 73.8,
+    "sure": true,
+    "explained": 0.385,
+    "stored": 0.205,
+    "why": ""
+   }
+  },
+  "55678": {
+   "task": "fold and stack the towels",
+   "left": {
+    "offset": -10.2,
+    "low": -16.9,
+    "high": -6.8,
+    "sure": true,
+    "explained": 0.528,
+    "stored": 0.528,
+    "why": ""
+   },
+   "right": {
+    "offset": -7.5,
+    "low": -15.8,
+    "high": -0.2,
+    "sure": true,
+    "explained": 0.36,
+    "stored": 0.36,
+    "why": ""
+   }
+  },
+  "55620": {
+   "task": "fold and stack the t-shirts",
+   "left": {
+    "offset": 64.1,
+    "low": 55.6,
+    "high": 69.8,
+    "sure": true,
+    "explained": 0.498,
+    "stored": 0.434,
+    "why": ""
+   },
+   "right": {
+    "offset": 78.4,
+    "low": 70.1,
+    "high": 88.0,
+    "sure": true,
+    "explained": 0.468,
+    "stored": 0.392,
+    "why": ""
+   }
+  },
+  "55647": {
+   "task": "place the wine glass upside down on the wine glass rack",
+   "left": {
+    "offset": 68.1,
+    "low": 45.9,
+    "high": 80.7,
+    "sure": true,
+    "explained": 0.574,
+    "stored": 0.529,
+    "why": ""
+   },
+   "right": {
+    "offset": 79.5,
+    "low": 70.5,
+    "high": 98.0,
+    "sure": true,
+    "explained": 0.377,
+    "stored": 0.328,
+    "why": ""
+   }
+  },
+  "58342": {
+   "task": "stack the books and files",
+   "left": {
+    "offset": 59.0,
+    "low": 52.1,
+    "high": 65.1,
+    "sure": true,
+    "explained": 0.342,
+    "stored": 0.308,
+    "why": ""
+   },
+   "right": {
+    "offset": 63.2,
+    "low": 49.4,
+    "high": 72.4,
+    "sure": true,
+    "explained": 0.238,
+    "stored": 0.205,
+    "why": ""
+   }
+  },
+  "58325": {
+   "task": "open the zip-top bag and remove the fake food",
+   "left": {
+    "offset": 73.7,
+    "low": 62.1,
+    "high": 83.8,
+    "sure": true,
+    "explained": 0.543,
+    "stored": 0.456,
+    "why": ""
+   },
+   "right": {
+    "offset": 64.9,
+    "low": 61.4,
+    "high": 69.1,
+    "sure": true,
+    "explained": 0.591,
+    "stored": 0.497,
+    "why": ""
+   }
+  },
+  "58461": {
+   "task": "place the coffee filter in the dripper",
+   "left": {
+    "offset": 71.9,
+    "low": 59.2,
+    "high": 92.4,
+    "sure": true,
+    "explained": 0.574,
+    "stored": 0.439,
+    "why": ""
+   },
+   "right": {
+    "offset": 55.3,
+    "low": 44.0,
+    "high": 77.9,
+    "sure": true,
+    "explained": 0.496,
+    "stored": 0.443,
+    "why": ""
+   }
+  },
+  "58372": {
+   "task": "take the credit cards out of the card holder",
+   "left": {
+    "offset": 66.1,
+    "low": 60.6,
+    "high": 71.1,
+    "sure": true,
+    "explained": 0.385,
+    "stored": 0.336,
+    "why": ""
+   },
+   "right": {
+    "offset": 63.0,
+    "low": 54.7,
+    "high": 70.1,
+    "sure": true,
+    "explained": 0.44,
+    "stored": 0.391,
+    "why": ""
+   }
+  },
+  "61359": {
+   "task": "fold and stack the t-shirts",
+   "left": {
+    "offset": 78.8,
+    "low": 71.7,
+    "high": 89.6,
+    "sure": true,
+    "explained": 0.343,
+    "stored": 0.24,
+    "why": ""
+   },
+   "right": {
+    "offset": 95.9,
+    "low": 81.8,
+    "high": 108.0,
+    "sure": true,
+    "explained": 0.382,
+    "stored": 0.248,
+    "why": ""
+   }
+  },
+  "61196": {
+   "task": "put the trash bags into the trash bin",
+   "left": {
+    "offset": 103.2,
+    "low": 93.6,
+    "high": 111.3,
+    "sure": true,
+    "explained": 0.346,
+    "stored": 0.002,
+    "why": ""
+   },
+   "right": {
+    "offset": 75.4,
+    "low": 69.0,
+    "high": 81.9,
+    "sure": true,
+    "explained": 0.343,
+    "stored": 0.151,
+    "why": ""
+   }
+  },
+  "61320": {
+   "task": "untangle the cables",
+   "left": {
+    "offset": 65.5,
+    "low": 60.5,
+    "high": 70.1,
+    "sure": true,
+    "explained": 0.573,
+    "stored": 0.483,
+    "why": ""
+   },
+   "right": {
+    "offset": 65.7,
+    "low": 61.3,
+    "high": 69.5,
+    "sure": true,
+    "explained": 0.574,
+    "stored": 0.491,
+    "why": ""
+   }
+  },
+  "61303": {
+   "task": "fold and stack the t-shirts",
+   "left": {
+    "offset": 98.8,
+    "low": 71.7,
+    "high": 132.9,
+    "sure": true,
+    "explained": 0.128,
+    "stored": -0.08,
+    "why": ""
+   },
+   "right": {
+    "offset": 67.1,
+    "low": 63.8,
+    "high": 71.3,
+    "sure": true,
+    "explained": 0.328,
+    "stored": 0.189,
+    "why": ""
+   }
+  },
+  "63922": {
+   "task": "pack the student bag",
+   "left": {
+    "offset": 65.7,
+    "low": 46.7,
+    "high": 80.9,
+    "sure": true,
+    "explained": 0.125,
+    "stored": 0.097,
+    "why": ""
+   },
+   "right": {
+    "offset": 58.0,
+    "low": 35.0,
+    "high": 78.7,
+    "sure": true,
+    "explained": 0.278,
+    "stored": 0.245,
+    "why": ""
+   }
+  },
+  "63884": {
+   "task": "organize the condiment bottles",
+   "left": {
+    "offset": 66.7,
+    "low": 47.7,
+    "high": 82.7,
+    "sure": true,
+    "explained": 0.207,
+    "stored": 0.169,
+    "why": ""
+   },
+   "right": {
+    "offset": 59.8,
+    "low": 41.6,
+    "high": 74.8,
+    "sure": true,
+    "explained": 0.274,
+    "stored": 0.24,
+    "why": ""
+   }
+  },
+  "63889": {
+   "task": "stack the hats",
+   "left": {
+    "offset": 73.1,
+    "low": 62.7,
+    "high": 87.5,
+    "sure": true,
+    "explained": 0.51,
+    "stored": 0.424,
+    "why": ""
+   },
+   "right": {
+    "offset": 72.5,
+    "low": 64.5,
+    "high": 80.3,
+    "sure": true,
+    "explained": 0.486,
+    "stored": 0.371,
+    "why": ""
+   }
+  },
+  "63910": {
+   "task": "pack the cookies",
+   "left": {
+    "offset": 66.8,
+    "low": 60.4,
+    "high": 70.9,
+    "sure": true,
+    "explained": 0.465,
+    "stored": 0.338,
+    "why": ""
+   },
+   "right": {
+    "offset": 64.4,
+    "low": 58.2,
+    "high": 70.0,
+    "sure": true,
+    "explained": 0.775,
+    "stored": 0.677,
+    "why": ""
+   }
+  },
+  "66674": {
+   "task": "fold and stack the t-shirts",
+   "left": {
+    "offset": 91.3,
+    "low": 82.4,
+    "high": 99.6,
+    "sure": true,
+    "explained": 0.48,
+    "stored": 0.293,
+    "why": ""
+   },
+   "right": {
+    "offset": 73.0,
+    "low": 65.6,
+    "high": 80.6,
+    "sure": true,
+    "explained": 0.581,
+    "stored": 0.47,
+    "why": ""
+   }
+  },
+  "66633": {
+   "task": "put the credit cards into the card holder",
+   "left": {
+    "offset": 73.8,
+    "low": 63.1,
+    "high": 83.7,
+    "sure": true,
+    "explained": 0.665,
+    "stored": 0.476,
+    "why": ""
+   },
+   "right": {
+    "offset": 68.2,
+    "low": 62.2,
+    "high": 73.8,
+    "sure": true,
+    "explained": 0.675,
+    "stored": 0.545,
+    "why": ""
+   }
+  },
+  "66581": {
+   "task": "place the plates into the plastic bin on the countertop",
+   "left": {
+    "offset": 66.6,
+    "low": 62.7,
+    "high": 71.6,
+    "sure": true,
+    "explained": 0.526,
+    "stored": 0.377,
+    "why": ""
+   },
+   "right": {
+    "offset": 69.8,
+    "low": 58.8,
+    "high": 78.7,
+    "sure": true,
+    "explained": 0.492,
+    "stored": 0.384,
+    "why": ""
+   }
+  },
+  "66610": {
+   "task": "clip the socks to the hanger",
+   "left": {
+    "offset": 62.6,
+    "low": 58.9,
+    "high": 66.3,
+    "sure": true,
+    "explained": 0.477,
+    "stored": 0.403,
+    "why": ""
+   },
+   "right": {
+    "offset": 71.4,
+    "low": 65.9,
+    "high": 78.3,
+    "sure": true,
+    "explained": 0.526,
+    "stored": 0.468,
+    "why": ""
+   }
+  },
+  "69207": {
+   "task": "take the wine glass off the wine glass rack",
+   "left": {
+    "offset": 73.5,
+    "low": 65.2,
+    "high": 86.2,
+    "sure": true,
+    "explained": 0.542,
+    "stored": 0.461,
+    "why": ""
+   },
+   "right": {
+    "offset": 63.8,
+    "low": 57.5,
+    "high": 69.9,
+    "sure": true,
+    "explained": 0.582,
+    "stored": 0.506,
+    "why": ""
+   }
+  },
+  "69202": {
+   "task": "put the photo into the frame",
+   "left": {
+    "offset": 63.0,
+    "low": 57.4,
+    "high": 69.8,
+    "sure": true,
+    "explained": 0.455,
+    "stored": 0.379,
+    "why": ""
+   },
+   "right": {
+    "offset": 74.7,
+    "low": 59.3,
+    "high": 118.3,
+    "sure": false,
+    "explained": -0.006,
+    "stored": -0.084,
+    "why": "the log does not explain this video"
+   }
+  },
+  "69339": {
+   "task": "insert the wireless bluetooth earbuds into the charging case",
+   "left": {
+    "offset": 70.5,
+    "low": 56.5,
+    "high": 83.3,
+    "sure": true,
+    "explained": 0.54,
+    "stored": 0.495,
+    "why": ""
+   },
+   "right": {
+    "offset": 63.6,
+    "low": 54.9,
+    "high": 72.6,
+    "sure": true,
+    "explained": 0.552,
+    "stored": 0.513,
+    "why": ""
+   }
+  },
+  "69245": {
+   "task": "fold and stack the t-shirts",
+   "left": {
+    "offset": 80.7,
+    "low": 70.3,
+    "high": 93.1,
+    "sure": true,
+    "explained": 0.571,
+    "stored": 0.442,
+    "why": ""
+   },
+   "right": {
+    "offset": 69.3,
+    "low": 66.2,
+    "high": 73.9,
+    "sure": true,
+    "explained": 0.581,
+    "stored": 0.457,
+    "why": ""
+   }
+  },
+  "72106": {
+   "task": "place the fruits into the plastic bag",
+   "left": {
+    "offset": 73.9,
+    "low": 68.3,
+    "high": 80.4,
+    "sure": true,
+    "explained": 0.444,
+    "stored": 0.332,
+    "why": ""
+   },
+   "right": {
+    "offset": 68.0,
+    "low": 60.2,
+    "high": 80.5,
+    "sure": true,
+    "explained": 0.334,
+    "stored": 0.276,
+    "why": ""
+   }
+  },
+  "72158": {
+   "task": "place the wine glass upside down on the wine glass rack",
+   "left": {
+    "offset": 73.6,
+    "low": 65.9,
+    "high": 82.5,
+    "sure": true,
+    "explained": 0.433,
+    "stored": 0.363,
+    "why": ""
+   },
+   "right": {
+    "offset": 74.2,
+    "low": 67.6,
+    "high": 79.0,
+    "sure": true,
+    "explained": 0.333,
+    "stored": 0.223,
+    "why": ""
+   }
+  },
+  "72193": {
+   "task": "fold a paper plane with a square sheet of paper (pick it up from the middle)",
+   "left": {
+    "offset": 74.5,
+    "low": 68.3,
+    "high": 80.6,
+    "sure": true,
+    "explained": 0.364,
+    "stored": 0.282,
+    "why": ""
+   },
+   "right": {
+    "offset": 64.1,
+    "low": 55.7,
+    "high": 73.5,
+    "sure": true,
+    "explained": 0.269,
+    "stored": 0.228,
+    "why": ""
+   }
+  },
+  "72010": {
+   "task": "pack the takeout coffee",
+   "left": {
+    "offset": 77.7,
+    "low": 39.6,
+    "high": 120.9,
+    "sure": false,
+    "explained": 0.094,
+    "stored": -0.067,
+    "why": "the log does not explain this video"
+   },
+   "right": {
+    "offset": 87.7,
+    "low": 75.1,
+    "high": 96.6,
+    "sure": true,
+    "explained": 0.669,
+    "stored": 0.535,
+    "why": ""
+   }
+  },
+  "74767": {
+   "task": "pack the cookies",
+   "left": {
+    "offset": 66.5,
+    "low": 55.1,
+    "high": 90.6,
+    "sure": true,
+    "explained": 0.545,
+    "stored": 0.458,
+    "why": ""
+   },
+   "right": {
+    "offset": 72.1,
+    "low": 67.8,
+    "high": 78.6,
+    "sure": true,
+    "explained": 0.444,
+    "stored": 0.309,
+    "why": ""
+   }
+  },
+  "74761": {
+   "task": "put the plastic bottles in the bin",
+   "left": {
+    "offset": 41.8,
+    "low": 33.5,
+    "high": 48.4,
+    "sure": true,
+    "explained": 0.447,
+    "stored": 0.414,
+    "why": ""
+   },
+   "right": {
+    "offset": 48.7,
+    "low": 43.6,
+    "high": 53.9,
+    "sure": true,
+    "explained": 0.422,
+    "stored": 0.385,
+    "why": ""
+   }
+  },
+  "74642": {
+   "task": "wrap the headphones",
+   "left": {
+    "offset": -20.2,
+    "low": -27.5,
+    "high": -9.8,
+    "sure": true,
+    "explained": 0.435,
+    "stored": 0.429,
+    "why": ""
+   },
+   "right": {
+    "offset": -12.5,
+    "low": -19.2,
+    "high": -2.1,
+    "sure": true,
+    "explained": 0.393,
+    "stored": 0.393,
+    "why": ""
+   }
+  },
+  "74694": {
+   "task": "erase the whiteboard",
+   "left": {
+    "offset": 80.6,
+    "low": 71.4,
+    "high": 91.2,
+    "sure": true,
+    "explained": 0.321,
+    "stored": 0.255,
+    "why": ""
+   },
+   "right": {
+    "offset": 99.4,
+    "low": 94.1,
+    "high": 103.1,
+    "sure": true,
+    "explained": 0.241,
+    "stored": 0.085,
+    "why": ""
+   }
+  },
+  "77507": {
+   "task": "organize the sunglasses",
+   "left": {
+    "offset": 64.5,
+    "low": 59.3,
+    "high": 70.0,
+    "sure": true,
+    "explained": 0.385,
+    "stored": 0.316,
+    "why": ""
+   },
+   "right": {
+    "offset": 83.2,
+    "low": 74.9,
+    "high": 91.8,
+    "sure": true,
+    "explained": 0.345,
+    "stored": 0.239,
+    "why": ""
+   }
+  },
+  "77549": {
+   "task": "pack the takeout coffee",
+   "left": {
+    "offset": 128.2,
+    "low": 64.7,
+    "high": 136.5,
+    "sure": false,
+    "explained": 0.513,
+    "stored": 0.481,
+    "why": "too little motion to pin the offset down"
+   },
+   "right": {
+    "offset": 63.4,
+    "low": 55.7,
+    "high": 91.1,
+    "sure": true,
+    "explained": 0.684,
+    "stored": 0.613,
+    "why": ""
+   }
+  },
+  "77537": {
+   "task": "pack the student bag",
+   "left": {
+    "offset": 77.4,
+    "low": 71.0,
+    "high": 87.5,
+    "sure": true,
+    "explained": 0.624,
+    "stored": 0.439,
+    "why": ""
+   },
+   "right": {
+    "offset": 70.0,
+    "low": 62.7,
+    "high": 77.0,
+    "sure": true,
+    "explained": 0.542,
+    "stored": 0.309,
+    "why": ""
+   }
+  },
+  "77634": {
+   "task": "untangle the cables",
+   "left": {
+    "offset": 70.5,
+    "low": 65.1,
+    "high": 76.1,
+    "sure": true,
+    "explained": 0.551,
+    "stored": 0.458,
+    "why": ""
+   },
+   "right": {
+    "offset": 74.6,
+    "low": 66.7,
+    "high": 85.3,
+    "sure": true,
+    "explained": 0.46,
+    "stored": 0.289,
+    "why": ""
+   }
+  },
+  "80096": {
+   "task": "unload the batteries from the remote control",
+   "left": {
+    "offset": 94.9,
+    "low": 82.5,
+    "high": 99.3,
+    "sure": true,
+    "explained": 0.5,
+    "stored": 0.425,
+    "why": ""
+   },
+   "right": {
+    "offset": 85.8,
+    "low": 72.3,
+    "high": 97.1,
+    "sure": true,
+    "explained": 0.429,
+    "stored": 0.341,
+    "why": ""
+   }
+  },
+  "80189": {
+   "task": "place the plates into the plastic bin on the countertop",
+   "left": {
+    "offset": 68.2,
+    "low": 46.7,
+    "high": 81.3,
+    "sure": true,
+    "explained": 0.428,
+    "stored": 0.367,
+    "why": ""
+   },
+   "right": {
+    "offset": 64.9,
+    "low": 37.6,
+    "high": 107.5,
+    "sure": false,
+    "explained": -0.004,
+    "stored": -0.072,
+    "why": "the log does not explain this video"
+   }
+  },
+  "80250": {
+   "task": "fold a paper plane with a square sheet of paper (pick it up from the middle)",
+   "left": {
+    "offset": 69.3,
+    "low": 58.8,
+    "high": 81.4,
+    "sure": true,
+    "explained": 0.195,
+    "stored": 0.161,
+    "why": ""
+   },
+   "right": {
+    "offset": 71.8,
+    "low": 64.5,
+    "high": 80.6,
+    "sure": true,
+    "explained": 0.282,
+    "stored": 0.197,
+    "why": ""
+   }
+  },
+  "80083": {
+   "task": "pack up the instrument practice props",
+   "left": {
+    "offset": 66.3,
+    "low": 54.7,
+    "high": 79.3,
+    "sure": true,
+    "explained": 0.558,
+    "stored": 0.498,
+    "why": ""
+   },
+   "right": {
+    "offset": 96.4,
+    "low": 87.9,
+    "high": 101.2,
+    "sure": true,
+    "explained": 0.539,
+    "stored": 0.404,
+    "why": ""
+   }
+  },
+  "83007": {
+   "task": "open and lay out the surgical kit",
+   "left": {
+    "offset": 78.1,
+    "low": 73.0,
+    "high": 83.5,
+    "sure": true,
+    "explained": 0.34,
+    "stored": 0.212,
+    "why": ""
+   },
+   "right": {
+    "offset": 84.8,
+    "low": 73.7,
+    "high": 94.2,
+    "sure": true,
+    "explained": 0.353,
+    "stored": 0.16,
+    "why": ""
+   }
+  },
+  "83051": {
+   "task": "organize the sunglasses",
+   "left": {
+    "offset": 69.9,
+    "low": 61.8,
+    "high": 84.2,
+    "sure": true,
+    "explained": 0.229,
+    "stored": 0.166,
+    "why": ""
+   },
+   "right": {
+    "offset": 90.3,
+    "low": 84.1,
+    "high": 96.8,
+    "sure": true,
+    "explained": 0.387,
+    "stored": 0.274,
+    "why": ""
+   }
+  },
+  "82927": {
+   "task": "fold the paper box",
+   "left": {
+    "offset": 75.5,
+    "low": 67.7,
+    "high": 87.1,
+    "sure": true,
+    "explained": 0.467,
+    "stored": 0.356,
+    "why": ""
+   },
+   "right": {
+    "offset": 73.0,
+    "low": 67.9,
+    "high": 77.9,
+    "sure": true,
+    "explained": 0.438,
+    "stored": 0.325,
+    "why": ""
+   }
+  },
+  "83114": {
+   "task": "turn the mug right side up",
+   "left": {
+    "offset": 74.1,
+    "low": 65.5,
+    "high": 82.0,
+    "sure": true,
+    "explained": 0.446,
+    "stored": 0.342,
+    "why": ""
+   },
+   "right": {
+    "offset": 67.8,
+    "low": 52.7,
+    "high": 85.6,
+    "sure": true,
+    "explained": 0.552,
+    "stored": 0.459,
+    "why": ""
+   }
+  },
+  "85670": {
+   "task": "fold and stack the skirts",
+   "left": {
+    "offset": 72.1,
+    "low": 67.7,
+    "high": 76.5,
+    "sure": true,
+    "explained": 0.321,
+    "stored": 0.133,
+    "why": ""
+   },
+   "right": {
+    "offset": 89.6,
+    "low": 80.1,
+    "high": 96.5,
+    "sure": true,
+    "explained": 0.286,
+    "stored": 0.161,
+    "why": ""
+   }
+  },
+  "85761": {
+   "task": "clip the socks to the hanger",
+   "left": {
+    "offset": 66.3,
+    "low": 51.2,
+    "high": 85.0,
+    "sure": true,
+    "explained": 0.522,
+    "stored": 0.433,
+    "why": ""
+   },
+   "right": {
+    "offset": 56.2,
+    "low": 40.5,
+    "high": 65.1,
+    "sure": true,
+    "explained": 0.507,
+    "stored": 0.471,
+    "why": ""
+   }
+  },
+  "85774": {
+   "task": "fold and stack the trousers",
+   "left": {
+    "offset": 64.1,
+    "low": 59.7,
+    "high": 69.4,
+    "sure": true,
+    "explained": 0.466,
+    "stored": 0.386,
+    "why": ""
+   },
+   "right": {
+    "offset": 70.7,
+    "low": 66.5,
+    "high": 75.4,
+    "sure": true,
+    "explained": 0.492,
+    "stored": 0.381,
+    "why": ""
+   }
+  },
+  "85781": {
+   "task": "fill the litter box with clean litter",
+   "left": {
+    "offset": 69.2,
+    "low": 62.6,
+    "high": 78.2,
+    "sure": true,
+    "explained": 0.538,
+    "stored": 0.423,
+    "why": ""
+   },
+   "right": {
+    "offset": 69.7,
+    "low": 66.1,
+    "high": 73.7,
+    "sure": true,
+    "explained": 0.565,
+    "stored": 0.424,
+    "why": ""
+   }
+  },
+  "88421": {
+   "task": "remove the keys from the keyring",
+   "left": {
+    "offset": 32.5,
+    "low": 28.3,
+    "high": 36.9,
+    "sure": true,
+    "explained": 0.315,
+    "stored": 0.292,
+    "why": ""
+   },
+   "right": {
+    "offset": 25.4,
+    "low": 15.4,
+    "high": 35.6,
+    "sure": true,
+    "explained": 0.353,
+    "stored": 0.346,
+    "why": ""
+   }
+  },
+  "88251": {
+   "task": "place the plates into the plastic bin on the countertop",
+   "left": {
+    "offset": 77.4,
+    "low": 69.1,
+    "high": 89.2,
+    "sure": true,
+    "explained": 0.346,
+    "stored": 0.193,
+    "why": ""
+   },
+   "right": {
+    "offset": 62.0,
+    "low": 57.2,
+    "high": 66.0,
+    "sure": true,
+    "explained": 0.272,
+    "stored": 0.104,
+    "why": ""
+   }
+  },
+  "88302": {
+   "task": "remove the phone from the phone stand",
+   "left": {
+    "offset": 82.7,
+    "low": 75.6,
+    "high": 91.6,
+    "sure": true,
+    "explained": 0.354,
+    "stored": 0.265,
+    "why": ""
+   },
+   "right": {
+    "offset": 77.7,
+    "low": 70.0,
+    "high": 94.8,
+    "sure": true,
+    "explained": 0.328,
+    "stored": 0.253,
+    "why": ""
+   }
+  },
+  "88235": {
+   "task": "place the glasses into the tray",
+   "left": {
+    "offset": -2.8,
+    "low": -4.3,
+    "high": -1.2,
+    "sure": true,
+    "explained": 0.276,
+    "stored": 0.276,
+    "why": ""
+   },
+   "right": {
+    "offset": -3.4,
+    "low": -6.5,
+    "high": 0.2,
+    "sure": true,
+    "explained": 0.549,
+    "stored": 0.549,
+    "why": ""
+   }
+  },
+  "91034": {
+   "task": "sort the eating utensils into containers",
+   "left": {
+    "offset": 66.2,
+    "low": 59.5,
+    "high": 70.7,
+    "sure": true,
+    "explained": 0.405,
+    "stored": 0.125,
+    "why": ""
+   },
+   "right": {
+    "offset": 82.3,
+    "low": 74.0,
+    "high": 89.8,
+    "sure": true,
+    "explained": 0.598,
+    "stored": 0.399,
+    "why": ""
+   }
+  },
+  "91117": {
+   "task": "organize the sunglasses",
+   "left": {
+    "offset": 76.4,
+    "low": 68.0,
+    "high": 84.7,
+    "sure": true,
+    "explained": 0.276,
+    "stored": 0.242,
+    "why": ""
+   },
+   "right": {
+    "offset": 76.6,
+    "low": 67.1,
+    "high": 84.2,
+    "sure": true,
+    "explained": 0.304,
+    "stored": 0.215,
+    "why": ""
+   }
+  },
+  "91084": {
+   "task": "sort the stationery into containers",
+   "left": {
+    "offset": 95.7,
+    "low": 86.6,
+    "high": 101.4,
+    "sure": true,
+    "explained": 0.356,
+    "stored": 0.199,
+    "why": ""
+   },
+   "right": {
+    "offset": 87.3,
+    "low": 79.0,
+    "high": 94.8,
+    "sure": true,
+    "explained": 0.396,
+    "stored": 0.243,
+    "why": ""
+   }
+  },
+  "91197": {
+   "task": "place and organize the plastic toys onto the shelf",
+   "left": {
+    "offset": 62.2,
+    "low": 59.3,
+    "high": 67.6,
+    "sure": true,
+    "explained": 0.184,
+    "stored": 0.149,
+    "why": ""
+   },
+   "right": {
+    "offset": 71.0,
+    "low": 65.5,
+    "high": 78.4,
+    "sure": true,
+    "explained": 0.56,
+    "stored": 0.445,
+    "why": ""
+   }
+  },
+  "93797": {
+   "task": "wrap the headphones",
+   "left": {
+    "offset": 76.7,
+    "low": 61.0,
+    "high": 100.4,
+    "sure": false,
+    "explained": -0.031,
+    "stored": -0.194,
+    "why": "the log does not explain this video"
+   },
+   "right": {
+    "offset": 72.0,
+    "low": 66.7,
+    "high": 78.3,
+    "sure": true,
+    "explained": 0.387,
+    "stored": 0.316,
+    "why": ""
+   }
+  },
+  "93655": {
+   "task": "take the fake fruits out of the plastic bag",
+   "left": {
+    "offset": 79.3,
+    "low": 70.1,
+    "high": 87.9,
+    "sure": true,
+    "explained": 0.432,
+    "stored": 0.282,
+    "why": ""
+   },
+   "right": {
+    "offset": 69.2,
+    "low": 64.6,
+    "high": 74.3,
+    "sure": true,
+    "explained": 0.568,
+    "stored": 0.46,
+    "why": ""
+   }
+  },
+  "93657": {
+   "task": "take the fake fruits out of the plastic bag",
+   "left": {
+    "offset": 53.7,
+    "low": 29.3,
+    "high": 91.2,
+    "sure": false,
+    "explained": -0.013,
+    "stored": -0.055,
+    "why": "the log does not explain this video"
+   },
+   "right": {
+    "offset": 62.9,
+    "low": 54.0,
+    "high": 70.9,
+    "sure": true,
+    "explained": 0.243,
+    "stored": 0.206,
+    "why": ""
+   }
+  },
+  "93660": {
+   "task": "pack the student bag",
+   "left": {
+    "offset": 67.4,
+    "low": 61.9,
+    "high": 72.8,
+    "sure": true,
+    "explained": 0.379,
+    "stored": 0.3,
+    "why": ""
+   },
+   "right": {
+    "offset": 72.1,
+    "low": 62.5,
+    "high": 80.7,
+    "sure": true,
+    "explained": 0.389,
+    "stored": 0.302,
+    "why": ""
+   }
+  },
+  "96636": {
+   "task": "sort the tools into containers",
+   "left": {
+    "offset": 40.8,
+    "low": 36.4,
+    "high": 104.3,
+    "sure": false,
+    "explained": 0.462,
+    "stored": 0.412,
+    "why": "too little motion to pin the offset down"
+   },
+   "right": {
+    "offset": 92.5,
+    "low": 85.4,
+    "high": 96.3,
+    "sure": true,
+    "explained": 0.322,
+    "stored": 0.208,
+    "why": ""
+   }
+  },
+  "96660": {
+   "task": "take the credit cards out of the card holder",
+   "left": {
+    "offset": 61.8,
+    "low": 56.4,
+    "high": 66.4,
+    "sure": true,
+    "explained": 0.477,
+    "stored": 0.414,
+    "why": ""
+   },
+   "right": {
+    "offset": 71.9,
+    "low": 64.5,
+    "high": 79.8,
+    "sure": true,
+    "explained": 0.428,
+    "stored": 0.363,
+    "why": ""
+   }
+  },
+  "96653": {
+   "task": "organize the medicine kit",
+   "left": {
+    "offset": 63.2,
+    "low": 59.6,
+    "high": 67.8,
+    "sure": true,
+    "explained": 0.596,
+    "stored": 0.545,
+    "why": ""
+   },
+   "right": {
+    "offset": 63.7,
+    "low": 51.6,
+    "high": 76.2,
+    "sure": true,
+    "explained": 0.505,
+    "stored": 0.464,
+    "why": ""
+   }
+  },
+  "96565": {
+   "task": "install the large spring",
+   "left": {
+    "offset": 78.2,
+    "low": 70.0,
+    "high": 86.0,
+    "sure": true,
+    "explained": 0.502,
+    "stored": 0.418,
+    "why": ""
+   },
+   "right": {
+    "offset": 72.4,
+    "low": 60.0,
+    "high": 91.8,
+    "sure": true,
+    "explained": 0.565,
+    "stored": 0.503,
+    "why": ""
+   }
+  },
+  "99121": {
+   "task": "load the staples into the stapler",
+   "left": {
+    "offset": -32.0,
+    "low": -33.5,
+    "high": -30.2,
+    "sure": true,
+    "explained": 0.468,
+    "stored": 0.429,
+    "why": ""
+   },
+   "right": {
+    "offset": -25.6,
+    "low": -28.7,
+    "high": -23.0,
+    "sure": true,
+    "explained": 0.399,
+    "stored": 0.375,
+    "why": ""
+   }
+  },
+  "99177": {
+   "task": "organize the sunglasses",
+   "left": {
+    "offset": 81.8,
+    "low": 69.7,
+    "high": 91.5,
+    "sure": true,
+    "explained": 0.401,
+    "stored": 0.322,
+    "why": ""
+   },
+   "right": {
+    "offset": 72.9,
+    "low": 65.1,
+    "high": 79.6,
+    "sure": true,
+    "explained": 0.248,
+    "stored": 0.14,
+    "why": ""
+   }
+  },
+  "99074": {
+   "task": "load the plates into the dish rack",
+   "left": {
+    "offset": 68.9,
+    "low": 65.9,
+    "high": 73.7,
+    "sure": true,
+    "explained": 0.278,
+    "stored": 0.138,
+    "why": ""
+   },
+   "right": {
+    "offset": 70.0,
+    "low": 62.6,
+    "high": 78.9,
+    "sure": true,
+    "explained": 0.345,
+    "stored": 0.282,
+    "why": ""
+   }
+  },
+  "99143": {
+   "task": "open the zip-top bag and remove the fake food",
+   "left": {
+    "offset": 76.4,
+    "low": 52.7,
+    "high": 91.3,
+    "sure": true,
+    "explained": 0.152,
+    "stored": 0.13,
+    "why": ""
+   },
+   "right": {
+    "offset": 82.6,
+    "low": 72.5,
+    "high": 92.2,
+    "sure": false,
+    "explained": 0.047,
+    "stored": 0.031,
+    "why": "the log does not explain this video"
+   }
+  },
+  "101905": {
+   "task": "put the credit cards into the card holder",
+   "left": {
+    "offset": 66.9,
+    "low": 57.6,
+    "high": 76.4,
+    "sure": true,
+    "explained": 0.422,
+    "stored": 0.315,
+    "why": ""
+   },
+   "right": {
+    "offset": 72.5,
+    "low": 66.0,
+    "high": 79.7,
+    "sure": true,
+    "explained": 0.489,
+    "stored": 0.382,
+    "why": ""
+   }
+  },
+  "102059": {
+   "task": "roll the socks",
+   "left": {
+    "offset": 76.7,
+    "low": 68.5,
+    "high": 83.1,
+    "sure": true,
+    "explained": 0.169,
+    "stored": 0.037,
+    "why": ""
+   },
+   "right": {
+    "offset": 73.1,
+    "low": 64.0,
+    "high": 82.4,
+    "sure": true,
+    "explained": 0.276,
+    "stored": 0.134,
+    "why": ""
+   }
+  },
+  "101977": {
+   "task": "put the plastic bottles in the bin",
+   "left": {
+    "offset": 58.2,
+    "low": 44.0,
+    "high": 68.0,
+    "sure": true,
+    "explained": 0.322,
+    "stored": 0.203,
+    "why": ""
+   },
+   "right": {
+    "offset": 54.8,
+    "low": 19.3,
+    "high": 74.9,
+    "sure": false,
+    "explained": 0.023,
+    "stored": -0.03,
+    "why": "the log does not explain this video"
+   }
+  },
+  "101907": {
+   "task": "put the credit cards into the card holder",
+   "left": {
+    "offset": 70.7,
+    "low": 58.7,
+    "high": 83.5,
+    "sure": true,
+    "explained": 0.599,
+    "stored": 0.392,
+    "why": ""
+   },
+   "right": {
+    "offset": 65.4,
+    "low": 61.1,
+    "high": 71.5,
+    "sure": true,
+    "explained": 0.497,
+    "stored": 0.395,
+    "why": ""
+   }
+  },
+  "104468": {
+   "task": "put the phone into the phone case",
+   "left": {
+    "offset": -16.1,
+    "low": -27.9,
+    "high": -5.2,
+    "sure": true,
+    "explained": 0.431,
+    "stored": 0.431,
+    "why": ""
+   },
+   "right": {
+    "offset": -15.4,
+    "low": -21.0,
+    "high": -10.5,
+    "sure": true,
+    "explained": 0.463,
+    "stored": 0.463,
+    "why": ""
+   }
+  },
+  "104465": {
+   "task": "fold and stack the t-shirts",
+   "left": {
+    "offset": 76.3,
+    "low": 70.6,
+    "high": 82.3,
+    "sure": true,
+    "explained": 0.294,
+    "stored": 0.168,
+    "why": ""
+   },
+   "right": {
+    "offset": 63.3,
+    "low": 49.3,
+    "high": 71.4,
+    "sure": true,
+    "explained": 0.299,
+    "stored": 0.211,
+    "why": ""
+   }
+  },
+  "104477": {
+   "task": "fold and stack the t-shirts",
+   "left": {
+    "offset": 74.6,
+    "low": 59.5,
+    "high": 85.4,
+    "sure": true,
+    "explained": 0.377,
+    "stored": 0.268,
+    "why": ""
+   },
+   "right": {
+    "offset": 58.7,
+    "low": 55.0,
+    "high": 62.0,
+    "sure": true,
+    "explained": 0.298,
+    "stored": 0.231,
+    "why": ""
+   }
+  },
+  "104531": {
+   "task": "put the wine bottle on the wine rack",
+   "left": {
+    "offset": 80.0,
+    "low": 72.4,
+    "high": 89.2,
+    "sure": true,
+    "explained": 0.316,
+    "stored": 0.22,
+    "why": ""
+   },
+   "right": {
+    "offset": 69.0,
+    "low": 62.6,
+    "high": 75.0,
+    "sure": true,
+    "explained": 0.592,
+    "stored": 0.483,
+    "why": ""
+   }
+  },
+  "107232": {
+   "task": "organize the condiment bottles",
+   "left": {
+    "offset": 73.0,
+    "low": 64.7,
+    "high": 127.6,
+    "sure": false,
+    "explained": 0.017,
+    "stored": 0.005,
+    "why": "the log does not explain this video"
+   },
+   "right": {
+    "offset": 69.2,
+    "low": 42.3,
+    "high": 135.4,
+    "sure": false,
+    "explained": 0.265,
+    "stored": 0.224,
+    "why": "too little motion to pin the offset down"
+   }
+  },
+  "107240": {
+   "task": "organize the desk",
+   "left": {
+    "offset": 36.2,
+    "low": 30.8,
+    "high": 103.9,
+    "sure": false,
+    "explained": 0.272,
+    "stored": 0.226,
+    "why": "too little motion to pin the offset down"
+   },
+   "right": {
+    "offset": 92.7,
+    "low": 88.5,
+    "high": 96.6,
+    "sure": true,
+    "explained": 0.395,
+    "stored": 0.265,
+    "why": ""
+   }
+  },
+  "107387": {
+   "task": "place the plates into the plastic bin on the countertop",
+   "left": {
+    "offset": -36.4,
+    "low": -43.2,
+    "high": -30.5,
+    "sure": true,
+    "explained": 0.567,
+    "stored": 0.528,
+    "why": ""
+   },
+   "right": {
+    "offset": -33.7,
+    "low": -38.1,
+    "high": -29.9,
+    "sure": true,
+    "explained": 0.511,
+    "stored": 0.482,
+    "why": ""
+   }
+  },
+  "107256": {
+   "task": "pack the candies",
+   "left": {
+    "offset": 77.2,
+    "low": 70.1,
+    "high": 86.7,
+    "sure": true,
+    "explained": 0.177,
+    "stored": 0.102,
+    "why": ""
+   },
+   "right": {
+    "offset": 72.3,
+    "low": 61.7,
+    "high": 79.9,
+    "sure": true,
+    "explained": 0.5,
+    "stored": 0.426,
+    "why": ""
+   }
+  },
+  "110184": {
+   "task": "sort the legos into containers by color",
+   "left": {
+    "offset": 70.3,
+    "low": 64.8,
+    "high": 75.7,
+    "sure": true,
+    "explained": 0.488,
+    "stored": 0.408,
+    "why": ""
+   },
+   "right": {
+    "offset": 64.5,
+    "low": 57.4,
+    "high": 72.6,
+    "sure": true,
+    "explained": 0.533,
+    "stored": 0.46,
+    "why": ""
+   }
+  },
+  "110186": {
+   "task": "sort the legos into containers by color",
+   "left": {
+    "offset": 68.0,
+    "low": 60.1,
+    "high": 74.7,
+    "sure": true,
+    "explained": 0.417,
+    "stored": 0.295,
+    "why": ""
+   },
+   "right": {
+    "offset": 81.8,
+    "low": 76.1,
+    "high": 88.5,
+    "sure": true,
+    "explained": 0.469,
+    "stored": 0.36,
+    "why": ""
+   }
+  },
+  "110119": {
+   "task": "fold the paper box",
+   "left": {
+    "offset": 62.8,
+    "low": 55.3,
+    "high": 68.4,
+    "sure": true,
+    "explained": 0.452,
+    "stored": 0.378,
+    "why": ""
+   },
+   "right": {
+    "offset": 69.3,
+    "low": 64.2,
+    "high": 74.7,
+    "sure": true,
+    "explained": 0.363,
+    "stored": 0.245,
+    "why": ""
+   }
+  },
+  "110170": {
+   "task": "sort the eating utensils into containers",
+   "left": {
+    "offset": 70.1,
+    "low": 62.6,
+    "high": 76.8,
+    "sure": true,
+    "explained": 0.539,
+    "stored": 0.486,
+    "why": ""
+   },
+   "right": {
+    "offset": 69.2,
+    "low": 64.2,
+    "high": 73.9,
+    "sure": true,
+    "explained": 0.656,
+    "stored": 0.573,
+    "why": ""
+   }
+  },
+  "115685": {
+   "task": "put the screwdriver in the bin",
+   "left": {
+    "offset": -35.3,
+    "low": -40.5,
+    "high": -27.6,
+    "sure": true,
+    "explained": 0.457,
+    "stored": 0.438,
+    "why": ""
+   },
+   "right": {
+    "offset": -30.5,
+    "low": -35.2,
+    "high": -24.9,
+    "sure": true,
+    "explained": 0.499,
+    "stored": 0.479,
+    "why": ""
+   }
+  },
+  "115677": {
+   "task": "put the plastic bottles in the bin",
+   "left": {
+    "offset": 63.5,
+    "low": 55.2,
+    "high": 70.5,
+    "sure": true,
+    "explained": 0.323,
+    "stored": 0.288,
+    "why": ""
+   },
+   "right": {
+    "offset": 63.5,
+    "low": 48.6,
+    "high": 75.1,
+    "sure": true,
+    "explained": 0.533,
+    "stored": 0.501,
+    "why": ""
+   }
+  },
+  "115630": {
+   "task": "remove the pillowcase from the pillow",
+   "left": {
+    "offset": 79.9,
+    "low": 73.4,
+    "high": 86.9,
+    "sure": true,
+    "explained": 0.539,
+    "stored": 0.296,
+    "why": ""
+   },
+   "right": {
+    "offset": 69.3,
+    "low": 62.1,
+    "high": 77.4,
+    "sure": true,
+    "explained": 0.591,
+    "stored": 0.423,
+    "why": ""
+   }
+  },
+  "115655": {
+   "task": "fold the paper box",
+   "left": {
+    "offset": 74.3,
+    "low": 63.6,
+    "high": 86.8,
+    "sure": true,
+    "explained": 0.385,
+    "stored": 0.303,
+    "why": ""
+   },
+   "right": {
+    "offset": 75.6,
+    "low": 63.1,
+    "high": 89.4,
+    "sure": true,
+    "explained": 0.401,
+    "stored": 0.334,
+    "why": ""
+   }
+  }
+ }
+}
