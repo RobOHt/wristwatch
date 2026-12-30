@@ -79,4 +79,23 @@ class JointLog:
         return qb - qa, (qa + qb) / 2
 
 
-MotionLog = PoseLog | JointLog
+@dataclass
+class GyroLog:
+    """Angular rates from an IMU next to the camera, as head-worn recorders store. The unit does not matter."""
+
+    times: np.ndarray
+    turned: np.ndarray  # rates added up over time
+
+    kind = "gyro"
+
+    @classmethod
+    def build(cls, times, rates) -> GyroLog:
+        t, w = _strict(times, rates)
+        area = (w[1:] + w[:-1]) / 2 * np.diff(t)[:, None]
+        return cls(t, np.concatenate([np.zeros((1, w.shape[1])), np.cumsum(area, 0)]))
+
+    def step(self, a: np.ndarray, b: np.ndarray) -> tuple[np.ndarray, None]:
+        return _interp(self.times, self.turned, b) - _interp(self.times, self.turned, a), None
+
+
+MotionLog = PoseLog | JointLog | GyroLog

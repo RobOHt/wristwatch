@@ -154,3 +154,33 @@ def test_world2cam_matrices_give_the_same_motion_as_the_pose():
     a, _ = signal.build(t, {"head_world2cam": m.reshape(80, 16)}).step(t[:-1], t[1:])
     b, _ = PoseLog.build(t, p, r).step(t[:-1], t[1:])
     assert np.allclose(a, b, atol=1e-6)
+
+
+def test_trace_lines_up_only_after_the_offset_is_applied(mount):
+    from wristwatch.clock import trace
+
+    rng = np.random.default_rng(9)
+    episodes = [Episode(str(i), *rig(rng, 70, mount=mount)) for i in range(5)]
+    t = trace(episodes, measure(episodes), "2")
+
+    def match(offset):
+        return np.corrcoef(t["video"], np.interp(t["video_ms"] + offset, t["log_ms"], t["log"]))[0, 1]
+
+    assert match(70) > 0.9
+    assert match(70) > match(0) + 0.05
+
+
+def test_a_gyro_is_enough(mount):
+    from wristwatch import GyroLog
+
+    rng = np.random.default_rng(10)
+    episodes = []
+    for i in range(5):
+        t = np.arange(500) * 1000 / FPS
+        rate = smooth(rng, 500, 3, 1.0)
+        turn = GyroLog.build(t, rate)
+        frames = t[20:-20]
+        seen, _ = turn.step(frames[:-1] - 45, frames[1:] - 45)
+        episodes.append(Episode(str(i), (seen @ mount[3:]).astype(np.float32), frames, GyroLog.build(t, rate * 57.3)))
+    report = measure(episodes)
+    assert max(abs(r.offset_ms + 45) for r in report.readings) < 5

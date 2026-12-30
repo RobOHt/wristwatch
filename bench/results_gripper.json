@@ -1,0 +1,236 @@
+{
+ "arms": 38,
+ "clear": 34,
+ "median": 70.0,
+ "near": 31,
+ "readings": [
+  {
+   "name": "fold_a_paper_plane_with_a_square",
+   "side": "left",
+   "lag": 90,
+   "match": 0.44
+  },
+  {
+   "name": "fold_a_paper_plane_with_a_square",
+   "side": "right",
+   "lag": 80,
+   "match": 0.56
+  },
+  {
+   "name": "fold_and_stack_the_skirts.mcap",
+   "side": "left",
+   "lag": 80,
+   "match": 0.55
+  },
+  {
+   "name": "fold_and_stack_the_skirts.mcap",
+   "side": "right",
+   "lag": 70,
+   "match": 0.61
+  },
+  {
+   "name": "insert_the_plug.mcap",
+   "side": "left",
+   "lag": 80,
+   "match": 0.54
+  },
+  {
+   "name": "insert_the_plug.mcap",
+   "side": "right",
+   "lag": 70,
+   "match": 0.57
+  },
+  {
+   "name": "organize_the_hangers.mcap",
+   "side": "left",
+   "lag": 80,
+   "match": 0.68
+  },
+  {
+   "name": "organize_the_hangers.mcap",
+   "side": "right",
+   "lag": 70,
+   "match": 0.66
+  },
+  {
+   "name": "place_and_organize_the_chips_bag",
+   "side": "left",
+   "lag": 70,
+   "match": 0.57
+  },
+  {
+   "name": "place_and_organize_the_chips_bag",
+   "side": "right",
+   "lag": 70,
+   "match": 0.64
+  },
+  {
+   "name": "place_and_organize_the_fake_frui",
+   "side": "left",
+   "lag": 80,
+   "match": 0.72
+  },
+  {
+   "name": "place_and_organize_the_fake_frui",
+   "side": "right",
+   "lag": 130,
+   "match": 0.26
+  },
+  {
+   "name": "place_and_organize_the_pasta_box",
+   "side": "left",
+   "lag": 160,
+   "match": 0.11
+  },
+  {
+   "name": "place_and_organize_the_pasta_box",
+   "side": "right",
+   "lag": 60,
+   "match": 0.64
+  },
+  {
+   "name": "place_and_organize_the_stuffed_t",
+   "side": "left",
+   "lag": 70,
+   "match": 0.59
+  },
+  {
+   "name": "place_and_organize_the_stuffed_t",
+   "side": "right",
+   "lag": 70,
+   "match": 0.65
+  },
+  {
+   "name": "place_the_coffee_filter_in_the_d",
+   "side": "left",
+   "lag": -160,
+   "match": 0.15
+  },
+  {
+   "name": "place_the_coffee_filter_in_the_d",
+   "side": "right",
+   "lag": 80,
+   "match": 0.6
+  },
+  {
+   "name": "place_the_food_in_the_zip_top_ba",
+   "side": "left",
+   "lag": 70,
+   "match": 0.56
+  },
+  {
+   "name": "place_the_food_in_the_zip_top_ba",
+   "side": "right",
+   "lag": 180,
+   "match": 0.79
+  },
+  {
+   "name": "place_the_plates_into_the_plasti",
+   "side": "left",
+   "lag": 70,
+   "match": 0.66
+  },
+  {
+   "name": "place_the_plates_into_the_plasti",
+   "side": "right",
+   "lag": 70,
+   "match": 0.59
+  },
+  {
+   "name": "place_the_t_shirt_on_the_hanger.",
+   "side": "left",
+   "lag": 60,
+   "match": 0.69
+  },
+  {
+   "name": "place_the_t_shirt_on_the_hanger.",
+   "side": "right",
+   "lag": 60,
+   "match": 0.55
+  },
+  {
+   "name": "remove_the_phone_from_the_phone_",
+   "side": "left",
+   "lag": 70,
+   "match": 0.55
+  },
+  {
+   "name": "remove_the_phone_from_the_phone_",
+   "side": "right",
+   "lag": 60,
+   "match": 0.65
+  },
+  {
+   "name": "remove_the_socks_clipped_to_the_",
+   "side": "left",
+   "lag": 80,
+   "match": 0.73
+  },
+  {
+   "name": "remove_the_socks_clipped_to_the_",
+   "side": "right",
+   "lag": 80,
+   "match": 0.58
+  },
+  {
+   "name": "set_the_dinner_table_for_one_per",
+   "side": "left",
+   "lag": 60,
+   "match": 0.67
+  },
+  {
+   "name": "set_the_dinner_table_for_one_per",
+   "side": "right",
+   "lag": 60,
+   "match": 0.75
+  },
+  {
+   "name": "sort_the_tools_into_containers.m",
+   "side": "left",
+   "lag": 60,
+   "match": 0.59
+  },
+  {
+   "name": "sort_the_tools_into_containers.m",
+   "side": "right",
+   "lag": 70,
+   "match": 0.68
+  },
+  {
+   "name": "take_the_beverage_out_of_the_can",
+   "side": "left",
+   "lag": 70,
+   "match": 0.59
+  },
+  {
+   "name": "take_the_beverage_out_of_the_can",
+   "side": "right",
+   "lag": -190,
+   "match": 0.23
+  },
+  {
+   "name": "unload_the_plates_from_the_dish_",
+   "side": "left",
+   "lag": 70,
+   "match": 0.61
+  },
+  {
+   "name": "unload_the_plates_from_the_dish_",
+   "side": "right",
+   "lag": -50,
+   "match": 0.75
+  },
+  {
+   "name": "wrap_the_cables.mcap",
+   "side": "left",
+   "lag": 80,
+   "match": 0.63
+  },
+  {
+   "name": "wrap_the_cables.mcap",
+   "side": "right",
+   "lag": 110,
+   "match": 0.63
+  }
+ ]
+}

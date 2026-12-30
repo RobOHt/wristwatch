@@ -14,7 +14,7 @@ import numpy as np
 from scipy.spatial.transform import Rotation
 
 from .clock import Episode, Report, measure
-from .motion import JointLog, MotionLog, PoseLog
+from .motion import GyroLog, JointLog, MotionLog, PoseLog
 
 Columns = dict[str, np.ndarray]
 
@@ -92,6 +92,13 @@ def candidates(features: dict[str, dict]) -> list[Signal]:
         if size < 6:
             continue
         names, before = names if len(names) == size else [], len(found)
+        rates = [i for i, n in enumerate(names) if re.search(r"(^|_|\.)(gx|gyro\.x|gyro_x)$", n)] or (
+            [3] if size == 6 and column.endswith("imu") else []
+        )
+        for i in rates:
+            found.append(Signal(f"{column}[gyro]", lambda t, c, k=column, i=i: GyroLog.build(t, c[k][:, i : i + 3])))
+        if rates and "imu" in column:
+            continue
         if size == 16 and names[:2] == ["m00", "m01"]:
             found.append(Signal(column, _matrix(column)))
             continue

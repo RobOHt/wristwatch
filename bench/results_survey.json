@@ -4029,7 +4029,7 @@ null,
 "cameras": [
 {
 "camera": "observation.images.left_gripper",
-"signal": "observation.state[left_ee]",
+"signal": "observation.imu[gyro]",
 "measured": 0,
 "of": 9,
 "median": null,
@@ -4042,90 +4042,90 @@ null,
 "readings": [
 [
 "182",
-36.6,
-17.0,
-65.8,
-0.013,
+-400.0,
+-400.0,
+-400.0,
+0.0,
 false,
 null,
 0.0
 ],
 [
 "230",
-9.4,
--233.4,
-374.6,
--0.293,
+-400.0,
+-400.0,
+-400.0,
+-0.0,
 false,
 null,
 0.0
 ],
 [
 "557",
-57.9,
--69.0,
-99.4,
-0.164,
+-400.0,
+-400.0,
+-400.0,
+0.0,
 false,
 null,
 0.0
 ],
 [
 "843",
--324.3,
--341.7,
-400.0,
--4.634,
+-312.6,
+-400.0,
+18.7,
+-0.127,
 false,
 null,
 0.0
 ],
 [
 "1955",
-60.0,
-45.5,
-104.8,
-0.067,
+-31.1,
+-400.0,
+400.0,
+-0.07,
 false,
 null,
 0.0
 ],
 [
 "2242",
-56.7,
--368.9,
-400.0,
--0.1,
+-18.3,
+-28.9,
+21.5,
+-0.108,
 false,
 null,
 0.0
 ],
 [
 "2296",
-21.6,
--400.0,
-44.4,
--0.087,
+5.5,
+-15.1,
+161.6,
+0.21,
 false,
 null,
 0.0
 ],
 [
 "2611",
-335.2,
--335.4,
-376.4,
--0.899,
+400.0,
+-161.3,
+400.0,
+-0.017,
 false,
 null,
 0.0
 ],
 [
 "3315",
-42.1,
-35.8,
-203.0,
-0.001,
+-5.9,
+-67.8,
+79.2,
+0.529,
 false,
 null,
 0.0
@@ -12669,43 +12669,48 @@ null,
 "cameras": [
 {
 "camera": "observation.images.left_gripper",
-"signal": "spatial.T_world_base[0:8]",
-"measured": 0,
+"signal": "observation.imu[gyro]",
+"measured": 1,
 "of": 10,
-"median": null,
-"low": null,
-"high": null,
-"explained": null,
-"stored": null,
+"median": 3.8,
+"low": 3.8,
+"high": 3.8,
+"explained": 0.412,
+"stored": 0.412,
 "repeats": 0.004,
-"groups": [],
+"groups": [
+[
+3.8,
+1
+]
+],
 "readings": [
 [
 "42",
-9.1,
--144.2,
-259.5,
-0.241,
+-400.0,
+-400.0,
+-400.0,
+-0.0,
 false,
 null,
 0.0
 ],
 [
 "104",
--53.4,
--249.6,
-336.4,
-0.295,
+-400.0,
+-400.0,
+-400.0,
+-0.0,
 false,
 null,
 0.0
 ],
 [
 "171",
--111.9,
 -400.0,
-400.0,
--1.58,
+-400.0,
+-400.0,
+0.0,
 false,
 null,
 0.0
@@ -12714,68 +12719,68 @@ null,
 "377",
 -400.0,
 -400.0,
-378.3,
--5.108,
+-400.0,
+-0.0,
 false,
 null,
 0.0
 ],
 [
 "704",
-9.3,
--73.5,
-129.7,
-0.003,
+1.7,
+-26.2,
+18.9,
+0.05,
 false,
 null,
 0.0
 ],
 [
 "832",
--5.7,
--129.1,
-25.4,
--0.094,
+-400.0,
+-400.0,
+42.0,
+-0.006,
 false,
 null,
 0.0
 ],
 [
 "1913",
-328.0,
--400.0,
-400.0,
--0.734,
+-49.0,
+-352.5,
+16.3,
+-0.054,
 false,
 null,
 0.0
 ],
 [
 "1916",
--14.0,
--381.3,
-400.0,
--0.42,
+-7.9,
+-23.5,
+56.6,
+0.085,
 false,
 null,
 0.0
 ],
 [
 "2245",
-32.9,
--168.8,
-400.0,
--6.21,
-false,
+3.8,
+-17.2,
+25.9,
+0.412,
+true,
 null,
 0.0
 ],
 [
 "2280",
-131.3,
-105.1,
-400.0,
-0.017,
+-0.4,
+-324.0,
+259.2,
+0.022,
 false,
 null,
 0.0
@@ -18480,6 +18485,97 @@ null,
 ]
 },
 {
+"id": "Avcon/egocentric-skilled-trades-sample",
+"part": "ego and UMI",
+"fps": 30.0,
+"robot": "human_egocentric",
+"license": "cc-by-nc-4.0",
+"downloads": 1226,
+"episodes_total": 6,
+"cameras": [
+{
+"camera": "observation.images.ego",
+"signal": "observation.state[gyro]",
+"measured": 6,
+"of": 6,
+"median": 12.8,
+"low": 2.5,
+"high": 21.4,
+"explained": 0.556,
+"stored": 0.556,
+"repeats": 0.0,
+"groups": [
+[
+12.8,
+6
+]
+],
+"readings": [
+[
+"0",
+21.4,
+18.5,
+23.3,
+0.731,
+true,
+null,
+0.0
+],
+[
+"1",
+2.5,
+-7.4,
+12.7,
+0.156,
+true,
+null,
+0.0
+],
+[
+"2",
+20.4,
+16.1,
+24.1,
+0.166,
+true,
+null,
+0.0
+],
+[
+"3",
+15.3,
+11.7,
+19.7,
+0.778,
+true,
+null,
+0.0
+],
+[
+"4",
+4.4,
+0.4,
+7.5,
+0.514,
+true,
+null,
+0.0
+],
+[
+"5",
+10.2,
+8.2,
+12.0,
+0.599,
+true,
+null,
+0.0
+]
+]
+}
+]
+},
+{
 "id": "EgoSteer/EgoSteer-RealWorld",
 "part": "ego and UMI",
 "fps": 30.0,
@@ -18602,6 +18698,268 @@ null,
 -93.2,
 -2.9,
 0.513,
+false,
+null,
+0.0
+]
+]
+}
+]
+},
+{
+"id": "OpenGraphLabs-Research/ego-tactile-manipulation",
+"part": "ego and UMI",
+"fps": 30.0,
+"robot": "ego_tactile_glove",
+"license": "cc-by-4.0",
+"downloads": 3576,
+"episodes_total": 72,
+"cameras": [
+{
+"camera": "observation.images.ego",
+"signal": "observation.wrist_imu.right[gyro]",
+"measured": 1,
+"of": 10,
+"median": 89.8,
+"low": 89.8,
+"high": 89.8,
+"explained": 0.119,
+"stored": 0.084,
+"repeats": 0.0,
+"groups": [
+[
+89.8,
+1
+]
+],
+"readings": [
+[
+"5",
+79.0,
+69.0,
+94.4,
+0.007,
+false,
+null,
+0.0
+],
+[
+"8",
+64.2,
+39.4,
+73.8,
+-0.002,
+false,
+null,
+0.0
+],
+[
+"16",
+89.8,
+64.5,
+114.6,
+0.119,
+true,
+null,
+0.0
+],
+[
+"20",
+107.8,
+78.1,
+142.8,
+0.065,
+false,
+null,
+0.0
+],
+[
+"30",
+400.0,
+-400.0,
+400.0,
+-0.161,
+false,
+null,
+0.0
+],
+[
+"35",
+62.5,
+-400.0,
+400.0,
+-0.031,
+false,
+null,
+0.0
+],
+[
+"45",
+148.6,
+115.2,
+188.8,
+-0.007,
+false,
+null,
+0.0
+],
+[
+"53",
+18.9,
+-91.0,
+114.4,
+0.027,
+false,
+null,
+0.0
+],
+[
+"57",
+107.1,
+-84.3,
+219.6,
+0.018,
+false,
+null,
+0.0
+],
+[
+"70",
+400.0,
+-383.2,
+400.0,
+-0.173,
+false,
+null,
+0.0
+]
+]
+}
+]
+},
+{
+"id": "OpenGraphLabs-Research/manus-egocentric-sample",
+"part": "ego and UMI",
+"fps": 30.0,
+"robot": "manus_gloves",
+"license": "apache-2.0",
+"downloads": 6085,
+"episodes_total": 20,
+"cameras": [
+{
+"camera": "observation.images.egocentric",
+"signal": "observation.state.imu[gyro]",
+"measured": 2,
+"of": 10,
+"median": -82.5,
+"low": -89.9,
+"high": -75.0,
+"explained": 0.358,
+"stored": 0.219,
+"repeats": 0.0,
+"groups": [
+[
+-82.5,
+2
+]
+],
+"readings": [
+[
+"2",
+-68.8,
+-93.9,
+-52.7,
+0.015,
+false,
+null,
+0.0
+],
+[
+"3",
+-88.4,
+-257.9,
+400.0,
+-0.027,
+false,
+null,
+0.0
+],
+[
+"4",
+-68.7,
+-100.0,
+-25.4,
+-0.002,
+false,
+null,
+0.0
+],
+[
+"6",
+-81.3,
+-101.6,
+-72.1,
+0.084,
+false,
+null,
+0.0
+],
+[
+"8",
+-86.9,
+-400.0,
+-70.1,
+0.026,
+false,
+null,
+0.0
+],
+[
+"10",
+-75.0,
+-84.7,
+-65.1,
+0.211,
+true,
+null,
+0.0
+],
+[
+"11",
+-94.5,
+-106.2,
+-79.3,
+0.018,
+false,
+null,
+0.0
+],
+[
+"13",
+-92.5,
+-121.1,
+-73.8,
+0.024,
+false,
+null,
+0.0
+],
+[
+"16",
+-89.9,
+-96.4,
+-82.8,
+0.505,
+true,
+null,
+0.0
+],
+[
+"19",
+-400.0,
+-400.0,
+-400.0,
+-0.0,
 false,
 null,
 0.0
@@ -18862,6 +19220,257 @@ null,
 ]
 },
 {
+"id": "neocambrian-ai/Neocambrian-UMI-1000",
+"part": "ego and UMI",
+"fps": 30.0,
+"robot": "umi_dual_gripper_tcp",
+"license": "cc-by-nc-4.0",
+"downloads": 6703,
+"episodes_total": 27073,
+"cameras": [
+{
+"camera": "left_wrist_0_camera/rgb/image",
+"signal": "left/position",
+"measured": 8,
+"of": 10,
+"median": 1.2,
+"low": -7.8,
+"high": 3.2,
+"explained": 0.433,
+"stored": 0.433,
+"repeats": 0.0,
+"groups": [
+[
+1.2,
+8
+]
+],
+"readings": [
+[
+"3780",
+-2.0,
+-3.9,
+-0.3,
+0.355,
+true,
+null,
+0.0
+],
+[
+"4022",
+-0.3,
+-1.9,
+1.2,
+0.574,
+true,
+null,
+0.0
+],
+[
+"4111",
+2.7,
+-0.8,
+5.9,
+0.267,
+true,
+null,
+0.0
+],
+[
+"4399",
+2.9,
+0.6,
+5.0,
+0.421,
+true,
+null,
+0.0
+],
+[
+"4576",
+3.2,
+0.9,
+5.6,
+0.534,
+true,
+null,
+0.0
+],
+[
+"4589",
+2.8,
+0.9,
+5.9,
+0.437,
+true,
+null,
+0.0
+],
+[
+"4613",
+-4.4,
+-5.6,
+-2.5,
+0.694,
+true,
+null,
+0.0
+],
+[
+"18903",
+-7.8,
+-9.2,
+-5.8,
+0.43,
+true,
+null,
+0.0
+],
+[
+"19477",
+3.2,
+-3.6,
+7.6,
+0.018,
+false,
+null,
+0.0
+],
+[
+"19537",
+3.9,
+-0.9,
+8.9,
+0.053,
+false,
+null,
+0.0
+]
+]
+},
+{
+"camera": "right_wrist_0_camera/rgb/image",
+"signal": "right/position",
+"measured": 8,
+"of": 10,
+"median": 1.4,
+"low": -2.5,
+"high": 5.3,
+"explained": 0.559,
+"stored": 0.559,
+"repeats": 0.0,
+"groups": [
+[
+1.4,
+8
+]
+],
+"readings": [
+[
+"3780",
+-2.5,
+-6.2,
+0.4,
+0.336,
+true,
+null,
+0.0
+],
+[
+"4022",
+-0.1,
+-4.5,
+4.3,
+0.57,
+true,
+null,
+0.0
+],
+[
+"4111",
+2.2,
+0.2,
+3.7,
+0.549,
+true,
+null,
+0.0
+],
+[
+"4399",
+3.3,
+1.2,
+5.2,
+0.698,
+true,
+null,
+0.0
+],
+[
+"4576",
+1.1,
+-1.3,
+3.0,
+0.608,
+true,
+null,
+0.0
+],
+[
+"4589",
+1.7,
+-1.6,
+5.3,
+0.384,
+true,
+null,
+0.0
+],
+[
+"4613",
+-2.2,
+-3.8,
+-0.9,
+0.626,
+true,
+null,
+0.0
+],
+[
+"18903",
+-249.0,
+-258.5,
+6.7,
+-1.249,
+false,
+null,
+0.0
+],
+[
+"19477",
+5.3,
+3.0,
+7.3,
+0.199,
+true,
+null,
+0.0
+],
+[
+"19537",
+13.1,
+3.8,
+22.1,
+0.055,
+false,
+null,
+0.0
+]
+]
+}
+]
+},
+{
 "id": "nvidia/ego_trocar",
 "part": "ego and UMI",
 "fps": 30.0,
@@ -19104,6 +19713,257 @@ null,
 44.4,
 53.3,
 0.203,
+true,
+null,
+0.0
+]
+]
+}
+]
+},
+{
+"id": "starpilot-ai/umiSample",
+"part": "ego and UMI",
+"fps": 30.0,
+"robot": "starpilot_yam_gripper",
+"license": "cc-by-4.0",
+"downloads": 907,
+"episodes_total": 31,
+"cameras": [
+{
+"camera": "observation.images.left_wrist_0_camera_rgb_image",
+"signal": "observation.state[gyro]",
+"measured": 3,
+"of": 10,
+"median": 24.0,
+"low": 21.2,
+"high": 26.9,
+"explained": 0.34,
+"stored": 0.296,
+"repeats": 0.006,
+"groups": [
+[
+24.0,
+3
+]
+],
+"readings": [
+[
+"2",
+29.7,
+24.2,
+31.6,
+0.06,
+false,
+null,
+0.0
+],
+[
+"4",
+33.2,
+27.8,
+400.0,
+0.047,
+false,
+null,
+0.0
+],
+[
+"6",
+26.9,
+22.6,
+32.7,
+0.335,
+true,
+null,
+0.0
+],
+[
+"10",
+24.0,
+20.5,
+28.9,
+0.34,
+true,
+null,
+0.0
+],
+[
+"11",
+21.2,
+17.4,
+24.7,
+0.448,
+true,
+null,
+0.0
+],
+[
+"16",
+-400.0,
+-400.0,
+-400.0,
+-0.0,
+false,
+null,
+0.0
+],
+[
+"21",
+-400.0,
+-400.0,
+-400.0,
+0.0,
+false,
+null,
+0.0
+],
+[
+"23",
+-400.0,
+-400.0,
+-400.0,
+-0.0,
+false,
+null,
+0.0
+],
+[
+"25",
+-400.0,
+-400.0,
+-400.0,
+0.0,
+false,
+null,
+0.0
+],
+[
+"29",
+-400.0,
+-400.0,
+-400.0,
+0.0,
+false,
+null,
+0.0
+]
+]
+},
+{
+"camera": "observation.images.right_wrist_0_camera_rgb_image",
+"signal": "observation.state[arm2_pose]",
+"measured": 7,
+"of": 10,
+"median": 7.8,
+"low": -3.0,
+"high": 26.5,
+"explained": 0.341,
+"stored": 0.292,
+"repeats": 0.001,
+"groups": [
+[
+7.8,
+7
+]
+],
+"readings": [
+[
+"2",
+23.4,
+15.5,
+30.5,
+0.154,
+true,
+null,
+0.0
+],
+[
+"4",
+26.1,
+20.5,
+32.8,
+0.341,
+true,
+null,
+0.0
+],
+[
+"6",
+2.1,
+-237.7,
+169.0,
+-1.332,
+false,
+null,
+0.0
+],
+[
+"10",
+7.8,
+5.0,
+10.8,
+0.561,
+true,
+null,
+0.0
+],
+[
+"11",
+-1.0,
+-4.2,
+3.1,
+0.196,
+true,
+null,
+0.0
+],
+[
+"16",
+20.3,
+-141.2,
+26.6,
+-0.842,
+false,
+null,
+0.0
+],
+[
+"21",
+4.4,
+-3.1,
+30.5,
+0.209,
+true,
+null,
+0.0
+],
+[
+"23",
+-3.0,
+-5.2,
+-0.7,
+0.586,
+true,
+null,
+0.0
+],
+[
+"25",
+-35.4,
+-95.4,
+24.5,
+0.252,
+false,
+null,
+0.0
+],
+[
+"29",
+26.5,
+3.2,
+35.9,
+0.612,
 true,
 null,
 0.0

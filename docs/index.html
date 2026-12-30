@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wristwatch: is your robot's video on time?</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Wristwatch measures how far a robot's wrist video runs ahead of or behind its motion log, from the content alone. Tested on 100 DROID recordings with hardware stamps and run on 101 public robot datasets.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23ffd60a'/><circle cx='16' cy='16' r='9' fill='none' stroke='%23111' stroke-width='3'/><path d='M16 10v6l4 3' fill='none' stroke='%23111' stroke-width='3'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="band hero">
+  <nav><strong>Wristwatch</strong><span class="links"><a href="#abc">ABC-130k</a><a href="#proof">Accuracy</a><a href="#survey">101 datasets</a><a href="#use">Use it</a><a href="https://github.com/RobOHt/wristwatch">Code</a></span></nav>
+  <h1>Is your robot’s video on time?</h1>
+  <p class="lead">A robot recording is a video and a motion log, kept by two clocks. When the clocks disagree, every training row pairs a picture with the wrong pose. Drag the slider until the two curves line up, then see what Wristwatch measured.</p>
+  <div class="tool">
+    <div class="tabs" role="group" aria-label="Recording"></div>
+    <div class="stage">
+      <figure><video id="video" muted playsinline loop preload="auto"></video><figcaption id="caption"></figcaption></figure>
+      <div class="scope">
+        <p class="key"><span class="k-video">Motion seen in the video</span><span class="k-log">Motion in the log</span></p>
+        <canvas id="scope" role="img" aria-label="Two curves over time, one from the video and one from the motion log"></canvas>
+        <label for="shift">Move the log <output id="shift-text" for="shift"></output></label>
+        <input id="shift" type="range" min="-250" max="250" step="1" value="0">
+        <div class="readout"><p><b id="explained"></b> of the video’s motion is explained by the log</p>
+          <div class="buttons"><button id="play" type="button">Pause</button><button id="speed" type="button" aria-pressed="false">Slow motion</button><button id="answer" type="button" class="main">Show the measurement</button></div></div>
+        <p id="verdict" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band how">
+  <h2>It needs no calibration target, robot model or trusted time stamps</h2>
+  <div class="cols">
+    <p>A camera on a wrist moves with the wrist, so the picture’s motion is close to a linear function of the logged motion, whatever the lens or the mounting. Wristwatch learns that function on the other episodes of the same rig, slides the log of this one in time, and keeps the offset where the log predicts the video best.</p>
+    <p>It works from end effector poses, bare joint angles or a head camera’s gyroscope. Every reading comes with an interval, and when the log cannot explain the video it says “can’t tell”. A dataset’s own time stamps would not show any of this, because LeRobot writes them as a perfect grid.</p>
+  </div>
+</section>
+
+<section class="band abc" id="abc">
+  <h2>ABC-130k runs on two clocks, and the camera station decides which</h2>
+  <p class="wide">ABC-130k describes itself as the largest open teleoperation dataset. I measured <span data-n="abc.sampled"></span> episodes spread evenly over the LeRobot copy. At stations whose pictures are 4:3 or 16:9, the arm log runs about 70 ms behind the video, a little over two frames. At the 16:10 stations it runs about 16 ms ahead.</p>
+  <div id="strip" class="chart" role="img" aria-label="Offsets of the sampled ABC-130k episodes by picture shape"></div>
+  <div class="cols">
+    <div><h3>Why I believe it</h3>
+      <ul>
+        <li>The left and right wrist cameras are measured separately and agree, with a correlation of <span data-n="abc.agree"></span> and a median difference of <span data-n="abc.diff"></span> ms.</li>
+        <li>In <span data-n="abc.raw.files"></span> original recordings from 4:3 stations, read at their own time stamps, the offset is <span data-n="abc.raw.median"></span> ms. The conversion did not add it.</li>
+        <li>A second check uses no flow model and no arm pose. It compares when the gripper is seen moving with when its log says so, and gives a median of <span data-n="gripper.median"></span> ms over <span data-n="gripper.clear"></span> arms.</li>
+        <li>The same code reads <span data-n="droid.median"></span> ms on DROID, where the truth is known, so the 70 ms is not a bias of the method.</li>
+      </ul></div>
+    <div><h3>What to do about it</h3>
+      <p>In the originals, camera frame k is stamped roughly 100 ms before arm row k. A converter that pairs by time stamp, as the official exporter does, ends up about 75 ms off. Pairing by row number leaves about 30 ms the other way.</p>
+      <p>The simple fix is to read the arm log 70 ms later for 4:3 and 16:9 episodes and 16 ms earlier for 16:10. One shift for the whole dataset makes the 16:10 episodes worse. I can see that the two clocks disagree, but not which of them is wrong.</p></div>
+  </div>
+</section>
+
+<section class="band matter">
+  <h2>A model can learn one offset by itself, but not two</h2>
+  <p class="wide">I trained a small network to predict the picture’s motion from the arm log, the core task of any action-conditioned video model, on ABC-130k. Test episodes were held out, and the correction used only the picture’s shape and the training episodes’ median. The bars show how much of the motion it explains in the median test recording.</p>
+  <div id="matter"></div>
+  <p class="wide">With eleven rows of context the network absorbs the common offset, and the correction gains it nothing on the 4:3 and 16:9 stations. The 16:10 stations, a small minority, still lose about a quarter of what they could have. This is a small model on <span data-n="abc.sampled"></span> episodes, so read it as a direction and not as a forecast for a large one.</p>
+</section>
+
+<section class="band proof" id="proof">
+  <h2>On 100 recordings with hardware stamps, 90% land within <span data-n="droid.p90"></span> ms</h2>
+  <p class="wide">DROID’s raw files keep the camera driver’s stamp for every picture, which makes them an answer key. Each dot is one recording from one of 13 labs, and zero means Wristwatch agrees with the hardware. Its 90% interval contains the common offset in <span data-n="droid.covered" data-f="pct"></span> of recordings.</p>
+  <div id="droid" class="chart" role="img" aria-label="Offsets against hardware stamps, by lab"></div>
+  <div class="facts">
+    <div><b><span data-n="planted.p95"></span> ms</b><p>95% of planted shifts come back within this, over <span data-n="planted.n"></span> sure readings from <span data-n="planted.datasets"></span> datasets the code had never seen. The rules were <a href="https://github.com/RobOHt/wristwatch/blob/main/bench/PROTOCOL.md">written down first</a>.</p></div>
+    <div><b><span data-n="planted.sure" data-f="pct"></span></b><p>of those readings are sure. For the rest it answers “can’t tell”.</p></div>
+    <div><b><span data-n="versus.wristwatch"></span> of <span data-n="versus.planted"></span></b><p>shifted episodes found in eight datasets. physlint 0.6.1, the closest open tool I know, found <span data-n="versus.physlint"></span>. Its timing rule is off by default and its author says it needs work.</p></div>
+  </div>
+  <h3>Missing frames</h3>
+  <p class="wide">When frames were cut from the middle of a video, it found the spot <span id="gaps"></span>. It also reported a jump in <span data-n="planted.false_steps" data-f="pct1"></span> of untouched episodes.</p>
+  <h3>Choosing the flow model</h3>
+  <p class="wide">On 39 of the DROID recordings, a neural flow model was no more accurate than a classic one that runs on a CPU, so the CPU one is used.</p>
+  <div class="scroll"><table id="flows"><thead><tr><th>Optical flow</th><th>Sure</th><th>90% within</th><th>Time per frame</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section class="band survey" id="survey">
+  <h2><span data-n="shares.frame"></span> of <span data-n="shares.own"></span> public datasets are off by a frame or more</h2>
+  <p class="wide">In all but one of those the video is the late one, as you would expect from a USB camera next to a fast joint bus. The count leaves out copies of DROID and ABC-130k, simulated data, and datasets with fewer than five sure episodes. Each dataset was sampled with at most ten episodes, so these are samples and not audits.</p>
+  <label for="find">Find a dataset</label>
+  <input id="find" type="search" placeholder="so101, unitree, umi" autocomplete="off">
+  <p id="count" aria-live="polite"></p>
+  <div class="tablebox"><table id="table"><thead><tr><th>Dataset and camera</th><th>Offset</th><th class="bar"><span>video late</span><span>log late</span></th><th>Sure</th></tr></thead><tbody></tbody></table></div>
+  <button id="more" type="button">Show all</button>
+</section>
+
+<section class="band limits">
+  <h2>Where it fails</h2>
+  <div class="cols">
+    <ul>
+      <li><b>Mixed rigs.</b> Each reading uses a motion model learned on the other episodes. In a dataset merged from many arms, such as dunnolab/so-combined-ru, there is no common model and almost nothing can be measured.</li>
+      <li><b>Hands and objects that fill the view.</b> If most of the picture moves for another reason than the wrist, the log explains too little of it.</li>
+      <li><b>Fixed cameras.</b> It only reads cameras that ride on something that is logged.</li>
+    </ul>
+    <ul>
+      <li><b>Egocentric video.</b> One head-worn set with a clean gyroscope could be read in all six recordings, at 13 ms. In two others almost every recording came back “can’t tell”.</li>
+      <li><b>Repeated rows.</b> My first version read exactly 0 ms on data padded from 15 to 30 frames a second, because picture and row were repeated together. Copies are now dropped first, and a test guards it.</li>
+      <li><b>Small gaps.</b> A loss of two or three frames is missed about four times in ten.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band use" id="use">
+  <h2>Check your own data</h2>
+  <p class="wide">It reads LeRobot v2 and v3 from the Hub or from disk, and fetches only the parts it needs. Six episodes of lerobot/svla_so100_pickplace took 16 seconds on a Mac mini.</p>
+<pre><code>uvx --from git+https://github.com/RobOHt/wristwatch wristwatch check lerobot/svla_so100_pickplace
+
+observation.images.wrist  (driven by observation.state)
+  video lags behind the log by 57 ms (1.7 frames), 6 of 6 episodes measured
+    episode      2    -55.7 ms  [-59, -52]  explains 61%
+    episode      3    -58.6 ms  [-62, -54]  explains 63%</code></pre>
+  <p class="wide">Add <code>--limit-ms 40</code> to fail a CI job. For more data there is a Ray Data operator, which decodes in parallel and passes on only the flow grid.</p>
+<pre><code>from wristwatch.ray_op import check_dataset
+readings = check_dataset("lerobot/svla_so100_pickplace", episodes=50).to_pandas()</code></pre>
+</section>
+</main>
+<footer class="band">
+  <p>Built by <a href="https://github.com/RobOHt">Robin Zhong</a>, December 2026. The <a href="https://github.com/RobOHt/wristwatch">code, tests and raw results</a> are open under Apache 2.0.</p>
+  <p>Clips: <a href="https://huggingface.co/datasets/XDOF/ABC-130k">ABC-130k</a> (Apache 2.0, by way of Voxel51’s mirror), <a href="https://huggingface.co/datasets/lerobot/svla_so100_pickplace">svla_so100_pickplace</a> (Apache 2.0), <a href="https://droid-dataset.github.io/">DROID</a> (CC BY 4.0), <a href="https://huggingface.co/datasets/murobotics/handumi-towel-raw-562">handumi-towel-raw-562</a> (CC BY 4.0), each cut to nine seconds. Not affiliated with any of them.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

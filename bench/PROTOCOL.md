@@ -15,3 +15,8 @@ Written and committed before the held-out datasets were measured.
 5. *The survey.* Offsets of the held-out and development datasets as published.
 
 A held-out number is quoted from the first complete run. If the code changes afterwards, the change and both numbers are reported.
+
+## Log
+
+- First complete held-out run on commit 0b1006a: the numbers in the README and on the page.
+- Support for world2cam matrices and gyroscopes was added afterwards. A second run on the final code changed 10 of 748 readings, all from a dataset whose log is now read through another column, and none of the summary numbers by more than one reading.

@@ -106,7 +106,9 @@ class _Fit:
         self.flow_scale = float(np.median(size)) + 1e-3
 
     def features(self, episode: Episode, offset: float) -> np.ndarray:
-        delta, where = episode.log.step(episode.frame_times[:-1] + offset, episode.frame_times[1:] + offset)
+        return self.shape(*episode.log.step(episode.frame_times[:-1] + offset, episode.frame_times[1:] + offset))
+
+    def shape(self, delta: np.ndarray, where: np.ndarray | None) -> np.ndarray:
         d = delta[:, self.keep] / self.scale[self.keep]
         if self.pose:
             return d
@@ -286,4 +288,41 @@ def measure(
         grid_ms=[float(g) for g in grid],
         curve=[round(float(v), 4) for v in pooled],
         rounds=done,
+    )
+
+
+def trace(episodes: list[Episode], report: Report, name: str, fine: int = 4, reach_ms: float = 400.0) -> dict:
+    """The evidence for one reading as two curves, for a person to line up: motion seen in the picture, motion in the log.
+
+    Both are projected on the direction in which the log's prediction varies most. The log's curve reaches past both ends
+    of the video, so that it can be slid by up to `reach_ms`.
+    """
+    readings = {r.name: r for r in report.readings}
+    episodes = [e for e in episodes if len(e.flow) >= 40]
+    fit = _Fit(episodes)
+    gram, cross, rows = 0, 0, 0
+    for e in episodes:
+        r = readings[e.name]
+        if e.name == name or not r.sure:
+            continue
+        y, w = fit.target(e)
+        x = fit.features(e, r.offset_ms) * w
+        gram, cross, rows = gram + x.T @ x, cross + x.T @ y, rows + len(x)
+    if not rows:
+        raise ValueError("no other episode was measured, so there is nothing to compare with")
+    model = _solve(gram, cross, rows)
+    e = next(e for e in episodes if e.name == name)
+    period = float(np.median(np.diff(e.frame_times)))
+    at = np.arange(e.frame_times[0] - reach_ms, e.frame_times[-1] + reach_ms, period / fine)
+    delta, where = e.log.step(at, at + period)
+    predicted = fit.shape(delta, where) @ model
+    seen = e.flow / fit.flow_scale * period / np.diff(e.frame_times)[:, None]
+    axis = np.linalg.svd(predicted - predicted.mean(0), full_matrices=False)[2][0]
+    axis = axis * (1 if axis[np.argmax(np.abs(axis))] > 0 else -1)
+    return dict(
+        video_ms=(e.frame_times[:-1] + e.frame_times[1:]) / 2,
+        video=seen @ axis,
+        log_ms=at + period / 2,
+        log=predicted @ axis,
+        reading=readings[name],
     )

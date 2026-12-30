@@ -37,10 +37,10 @@ def run(train, test, shifts, window, seed):
     for e in test:
         n = len(e["flow"]); groups["all"].append((at, at + n)); groups[e["station"]].append((at, at + n)); at += n
     for g, spans in groups.items():
-        if spans: out[g] = float(np.median([1 - err[a:b].sum() / (tot[a:b].sum() + 1e-6) for a, b in spans]))
+        out[g] = [float(1 - err[a:b].sum() / (tot[a:b].sum() + 1e-6)) for a, b in spans]
     return out
 if __name__ == "__main__":
-    torch.set_num_threads(3); E = load(); eps = sorted({e["ep"] for e in E}); rng = np.random.default_rng(0); test = set(rng.permutation(eps)[: len(eps) // 4].tolist())
+    torch.set_num_threads(2); E = load(); eps = sorted({e["ep"] for e in E}); fold = int(sys.argv[2]) if len(sys.argv) > 2 else 0; order = np.random.default_rng(0).permutation(eps); test = set(order[fold::4].tolist())
     tr, te = [e for e in E if e["ep"] not in test], [e for e in E if e["ep"] in test]
     med = {s: float(np.median([e["offset"] for e in tr if e["station"] == s and e["sure"]])) for s in ("16:10", "other")}
     print("training medians", med, "arms", len(tr), len(te), "test 16:10:", sum(e["station"] == "16:10" for e in te))
@@ -48,5 +48,5 @@ if __name__ == "__main__":
     pick_window = int(sys.argv[1]) if len(sys.argv) > 1 else None
     for wname, window in (("this row only", [0]), ("this row and the 5 before", [-5, -4, -3, -2, -1, 0]), ("5 rows either side", list(range(-5, 6))))[slice(pick_window, None if pick_window is None else pick_window + 1)]:
         for v, sh in variants.items():
-            r = [run(tr, te, sh, window, s) for s in range(3)]; res[f"{wname} | {v}"] = {k: [round(x[k], 3) for x in r] for k in r[0]}; print(f"{wname:28s} {v:11s}", {k: round(float(np.mean([x[k] for x in r])), 3) for k in r[0]}, flush=True)
-    json.dump(dict(medians=med, results=res, train=len(tr), test=len(te)), open(HERE + f"/results_matter_{pick_window}.json", "w"), indent=1)
+            r = [run(tr, te, sh, window, s) for s in range(1)]; res[f"{wname} | {v}"] = r[0]; print(f"{wname:28s} {v:11s}", {k: round(float(np.median(r[0][k])), 3) for k in r[0]}, flush=True)
+    json.dump(dict(medians=med, results=res, train=len(tr), test=len(te)), open(HERE + f"/results_matter_{pick_window}_{fold}.json", "w"), indent=1)
