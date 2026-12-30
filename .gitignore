@@ -7,3 +7,5 @@ bench/cache/
 node_modules/
 dist/
 .DS_Store
+.physlint/
+bench/cache_ego/

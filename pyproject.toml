@@ -34,3 +34,6 @@ packages = ["src/wristwatch"]
 
 [tool.ruff]
 line-length = 120
+
+[tool.ruff.lint]
+ignore = ["C408"]

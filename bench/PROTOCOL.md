@@ -18,5 +18,5 @@ A held-out number is quoted from the first complete run. If the code changes aft
 
 ## Log
 
-- First complete held-out run on commit 0b1006a: the numbers in the README and on the page.
+- First complete held-out run on the commit "Step detection, Ray operator, benchmark scripts. Frozen before the held-out run": the numbers in the README and on the page.
 - Support for world2cam matrices and gyroscopes was added afterwards. A second run on the final code changed 10 of 748 readings, all from a dataset whose log is now read through another column, and none of the summary numbers by more than one reading.

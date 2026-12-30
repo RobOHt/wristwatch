@@ -39,7 +39,7 @@ def one(p):
         except Exception as x:out.append((side,repr(x)[:80]))
     return p.split('/')[-1][:32],out
 if __name__=='__main__':
-    ps=[p for p in sorted(glob.glob('lab/mcap/*.mcap')) if not p.endswith('/a.mcap')]
+    ps=[p for p in sorted(glob.glob(os.environ.get("WRISTWATCH_LAB", "lab") + "/mcap/*.mcap")) if not p.endswith('/a.mcap')]
     with E(5) as ex:
         R=[(n,*o) for n,x in ex.map(one,ps) for o in x if len(o)==4]
     good=[r for r in R if r[3]>=0.4];o=np.array([r[2] for r in good]);print(len(R),"arms,",len(good),"with a clear match, median",np.median(o),"ms,",int((abs(o-75)<=25).sum()),"within 50 to 100 ms",sorted(o.tolist()))
