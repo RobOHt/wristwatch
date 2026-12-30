@@ -58,6 +58,20 @@ def _pose(column: str, xyz: list[int], rot: list[int], how: str) -> Callable[[np
     return build
 
 
+def _matrix(column: str) -> Callable[[np.ndarray, Columns], MotionLog]:
+    """A 4 x 4 row-major transform. `world2cam` is turned around, because the camera's own motion is what moves the picture."""
+
+    def build(t, c):
+        m = np.asarray(c[column], float).reshape(-1, 4, 4)
+        r, p = Rotation.from_matrix(m[:, :3, :3]), m[:, :3, 3]
+        if "world2" in column.lower():
+            r = r.inv()
+            p = -r.apply(p)
+        return PoseLog.build(t, p, r)
+
+    return build
+
+
 def candidates(features: dict[str, dict]) -> list[Signal]:
     """`features` is the block of that name in a LeRobot info.json."""
     found: list[Signal] = []
@@ -78,6 +92,9 @@ def candidates(features: dict[str, dict]) -> list[Signal]:
         if size < 6:
             continue
         names, before = names if len(names) == size else [], len(found)
+        if size == 16 and names[:2] == ["m00", "m01"]:
+            found.append(Signal(column, _matrix(column)))
+            continue
         quat = [i for i, n in enumerate(names) if re.search(r"(^|_|\.)qx$", n)]
         for i in quat:
             if i >= 3 and i + 3 < size:

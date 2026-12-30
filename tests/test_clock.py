@@ -139,3 +139,18 @@ def test_shift_rows_moves_the_log_onto_its_picture():
     angle = (np.linspace(3, 3.4, 9)[:, None] + np.pi) % (2 * np.pi) - np.pi
     wrapped, _ = shift_rows(angle, 50, 10, wrap=True)
     assert np.abs(wrapped).min() > 2.8, "halfway between +179 and -179 degrees is 180, not 0"
+
+
+def test_world2cam_matrices_give_the_same_motion_as_the_pose():
+    from wristwatch.signals import candidates
+
+    rng = np.random.default_rng(8)
+    r, p = Rotation.from_rotvec(np.cumsum(smooth(rng, 80, 3, 0.05), 0)), np.cumsum(smooth(rng, 80, 3, 0.02), 0)
+    m = np.tile(np.eye(4), (80, 1, 1))
+    m[:, :3, :3], m[:, :3, 3] = r.inv().as_matrix(), -r.inv().apply(p)
+    names = [f"m{i}{j}" for i in range(4) for j in range(4)]
+    (signal,) = candidates({"head_world2cam": dict(dtype="float32", shape=[16], names=names)})
+    t = np.arange(80.0)
+    a, _ = signal.build(t, {"head_world2cam": m.reshape(80, 16)}).step(t[:-1], t[1:])
+    b, _ = PoseLog.build(t, p, r).step(t[:-1], t[1:])
+    assert np.allclose(a, b, atol=1e-6)

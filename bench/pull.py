@@ -4,7 +4,7 @@ import numpy as np
 from wristwatch.flow import video_flow
 from wristwatch.lerobot import Dataset, sample
 from wristwatch.signals import cameras
-CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cache")
+CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), os.environ.get("WW_CACHE", "cache"))
 def pull(name, episodes=10, seconds=20.0, cams=None):
     out = f"{CACHE}/{name.replace('/', '__')}.npy"
     if os.path.exists(out): return "cached"
